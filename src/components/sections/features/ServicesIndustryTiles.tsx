@@ -37,10 +37,10 @@ const defaultItems: Industry[] = [
     title: "Car Body Repair",
     description: "Expert car body repair, collision damage restoration, panel beating, dent & scratch repair, and precision color paint refinishing.",
     facts: ["Collision damage & dent repair", "Body panel restoration & alignment", "Precision color match paint refinishing"],
-    imageSrc: "photo://auto body repair technician fixing damaged car panel in workshop",
-    imageAlt: "Auto body repair technician fixing damaged car panel in workshop",
-    beforeSrc: "photo://dented damaged car body collision repair before restoration",
-    beforeAlt: "Damaged dented car body before auto body repair",
+    imageSrc: "https://img.b2bpic.net/free-photo/auto-service-salon-doign-car-wrapping_23-2149593833.jpg",
+    imageAlt: "Auto service salon doign car wrapping",
+    beforeSrc: "https://img.b2bpic.net/free-photo/wildfire-its-consequences-nature_23-2151099473.jpg",
+    beforeAlt: "Wildfire and its consequences on nature",
     href: "#contact",
   },
   {
@@ -86,7 +86,7 @@ const defaultItems: Industry[] = [
 ];
 
 const fallbackBeforePhotos: Record<string, string> = {
-  "Car Body Repair": "photo://dented damaged car body collision repair before restoration",
+  "Car Body Repair": "https://img.b2bpic.net/free-photo/old-car-grass_181624-35496.jpg",
   "Engine Diagnostics": "https://img.b2bpic.net/free-photo/modern-automobile-mechanic-composition_23-2147881852.jpg",
   "Brake Repair & Service": "https://img.b2bpic.net/free-photo/car-damage-road-accident-car-insurance_1150-18101.jpg",
   "Oil & Maintenance": "https://img.b2bpic.net/free-photo/young-man-trying-repair-car_23-2148514927.jpg",
