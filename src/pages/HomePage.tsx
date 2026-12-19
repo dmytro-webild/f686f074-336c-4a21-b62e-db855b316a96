@@ -31,7 +31,7 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutIntroStatement" data-webild-section-id="AboutIntroStatement-1" data-section="about">
         <AboutIntroStatement
           label="Our Commitment"
-          title="At 5xline Inc, we don't just fix cars; we restore confidence in your vehicle. Our experts ensure your daily commute is safe and reliable every time."
+          title="At 5xline Inc, we don't just fix cars; we restore confidence in your vehicle with multi-locations in Ventura and Los Angeles. Our experts ensure your daily commute is safe and reliable every time."
           button={{
             text: "Visit Our Shop",
             href: "#contact"
