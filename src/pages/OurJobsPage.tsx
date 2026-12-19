@@ -66,36 +66,36 @@ const HOVER_PROJECT_ITEMS = [
   {
     title: "BMW M4 - Frame Alignment & Body Paint",
     meta: ["Body Repair", "Oxnard Center", "3 Days"],
-    imageSrc: "https://img.b2bpic.net/free-photo/employees-working-together-fix-car_482257-76242.jpg",
-    imageAlt: "BMW body repair job example",
+    imageSrc: "https://img.b2bpic.net/free-photo/auto-service-salon-doign-car-wrapping_23-2149593873.jpg",
+    imageAlt: "Auto service salon doign car wrapping",
     href: "/#contact"
   },
   {
     title: "Ford F-150 - Transmission & Drivetrain Flush",
     meta: ["Maintenance", "Ventura & LA", "1 Day"],
-    imageSrc: "https://img.b2bpic.net/free-photo/male-car-mechanic-training-aprentice-car-repair-shop_23-2150367529.jpg",
-    imageAlt: "Ford F-150 truck service job example",
+    imageSrc: "https://img.b2bpic.net/free-photo/mechanic-checking-car_329181-11879.jpg",
+    imageAlt: "Mechanic checking a car",
     href: "/#contact"
   },
   {
     title: "Audi S5 - Ceramic Brake & Caliper Upgrade",
     meta: ["Brake Service", "Oxnard Center", "Same Day"],
-    imageSrc: "https://img.b2bpic.net/free-photo/male-mechanic-working-shop-car_23-2150170035.jpg",
-    imageAlt: "Audi S5 brake repair job example",
+    imageSrc: "https://img.b2bpic.net/free-photo/man-fixing-wheel-bolts_23-2148321924.jpg",
+    imageAlt: "Man fixing the wheel bolts",
     href: "/#contact"
   },
   {
     title: "Mercedes C-Class - Computer Fault & Sensor Diagnostic",
     meta: ["Diagnostics", "Oxnard Center", "1 Day"],
-    imageSrc: "https://img.b2bpic.net/free-photo/hands-mechanic-using-diagnostic-tool_1170-1146.jpg",
-    imageAlt: "Mercedes engine diagnostic job example",
+    imageSrc: "https://img.b2bpic.net/free-photo/top-view-woman-repairing-car_23-2150171260.jpg",
+    imageAlt: "Top view woman repairing car",
     href: "/#contact"
   },
   {
     title: "Porsche - Laser Wheel Alignment & Suspension Tuning",
     meta: ["Tire & Suspension", "Oxnard Center", "2 Hours"],
-    imageSrc: "https://img.b2bpic.net/free-photo/new-one-mechanic-holding-tire-repair-garage-replacement-winter-summer-tires_146671-16773.jpg",
-    imageAlt: "Porsche wheel alignment and tire service",
+    imageSrc: "https://img.b2bpic.net/free-photo/portrait-mechanic-carrying-tyre_1170-1157.jpg",
+    imageAlt: "Portrait of mechanic carrying a tyre",
     href: "/#contact"
   }
 ];
