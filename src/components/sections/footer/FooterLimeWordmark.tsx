@@ -13,6 +13,7 @@ type FooterColumn = { title: string; links: FooterLink[] };
 
 type FooterLimeWordmarkProps = {
   description?: string;
+  address?: string;
   primaryButton?: { text: string; href?: string };
   columns?: FooterColumn[];
   wordmark?: string;
@@ -39,6 +40,7 @@ const formatTime = (timeZone: string) => {
 
 const FooterLimeWordmark = ({
   description = "Start your project today. Tell us about your site and let's work together to reach your goals.",
+  address,
   primaryButton = { text: "Start a project", href: "#contact" },
   columns = defaultColumns,
   wordmark = "©Studio",
@@ -81,6 +83,12 @@ const FooterLimeWordmark = ({
               <motion.p {...rise(0)} className="text-balance text-[length:var(--text-body-lg)] font-medium leading-[1.2] tracking-[-0.04em]">
                 {description}
               </motion.p>
+            )}
+            {address && (
+              <motion.div {...rise(0.05)} className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
+                <span className="text-accent font-semibold">Address: </span>
+                <span className="normal-case font-sans text-foreground text-[length:var(--text-body)]">{address}</span>
+              </motion.div>
             )}
             {primaryButton && (
               <motion.div {...rise(0.1)}>

@@ -17,7 +17,7 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroColumnGrid" data-webild-section-id="HeroColumnGrid-1" data-section="hero" data-scene>
         <HeroColumnGrid
           title="Your Vehicle, Expertly Maintained at 5xline Inc"
-          description="Professional automotive care for those who value quality and reliability. Come visit our shop today for a professional inspection."
+          description="Professional automotive care located at 640 Mountain View Ave, Oxnard, CA 93030. Come visit our shop today for a professional inspection."
           primaryButton={{
             text: "Visit Our Shop",
             href: "#contact"
@@ -31,7 +31,7 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutIntroStatement" data-webild-section-id="AboutIntroStatement-1" data-section="about">
         <AboutIntroStatement
           label="Our Commitment"
-          title="At 5xline Inc, we don't just fix cars; we restore confidence in your vehicle with multi-locations in Ventura and Los Angeles. Our experts ensure your daily commute is safe and reliable every time."
+          title="At 5xline Inc, we don't just fix cars; we restore confidence in your vehicle at 640 Mountain View Ave, Oxnard, CA 93030 and across Ventura & Los Angeles. Our experts ensure your daily commute is safe and reliable every time."
           button={{
             text: "Visit Our Shop",
             href: "#contact"
@@ -40,13 +40,13 @@ export default function HomePage() {
           imageAlt="multi location auto repair service shop center buildings in Ventura and Los Angeles"
           locations={[
             {
-              title: "Ventura Auto Repair Center",
-              subtitle: "Ventura Location",
+              title: "Oxnard Main Repair Center",
+              subtitle: "640 Mountain View Ave, Oxnard, CA 93030",
               imageSrc: "https://img.b2bpic.net/free-photo/industrial-park-factory-building-warehouse_1417-1916.jpg",
               imageAlt: "Industrial Park, factory building, warehouse"
             },
             {
-              title: "Los Angeles Auto Repair Center",
+              title: "Los Angeles Repair Center",
               subtitle: "Los Angeles Location",
               imageSrc: "https://img.b2bpic.net/free-photo/cheerful-mechanic-standing-near-cars_23-2147897989.jpg",
               imageAlt: "Cheerful mechanic standing near cars"
@@ -215,8 +215,12 @@ export default function HomePage() {
           }}
           items={[
             {
+              title: "Where is your auto repair shop located?",
+              description: "Our main repair facility is located at 640 Mountain View Ave, Oxnard, CA 93030."
+            },
+            {
               title: "Do I need an appointment?",
-              description: "While we accept walk-ins, scheduling ensures faster service."
+              description: "While we accept walk-ins at 640 Mountain View Ave, scheduling in advance ensures faster turnaround."
             },
             {
               title: "Are you open on weekends?",
@@ -245,6 +249,7 @@ export default function HomePage() {
       <div id="contact" data-webild-section="ContactColumnWindow" data-webild-section-id="ContactColumnWindow-1" data-section="contact">
         <ContactColumnWindow
           title="Contact 5xline Inc"
+          address="640 Mountain View Ave, Oxnard, CA 93030"
           submitText="Send Message"
           successText="Thank you. Our team will contact you shortly."
           images={[

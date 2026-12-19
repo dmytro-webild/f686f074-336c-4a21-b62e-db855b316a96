@@ -38,12 +38,26 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterLimeWordmark
-          description="Ready to get your car serviced by honest automotive experts? Visit 5xline Inc today for comprehensive maintenance, inspection, and repairs."
+          description="Ready to get your car serviced by honest automotive experts? Visit 5xline Inc today at 640 Mountain View Ave, Oxnard, CA 93030."
+          address="640 Mountain View Ave, Oxnard, CA 93030"
           primaryButton={{
             text: "Get Directions",
             href: "#contact"
           }}
           columns={[
+            {
+              title: "Location",
+              links: [
+                {
+                  text: "640 Mountain View Ave",
+                  href: "#contact"
+                },
+                {
+                  text: "Oxnard, CA 93030",
+                  href: "#contact"
+                }
+              ]
+            },
             {
               title: "Navigation",
               links: [
@@ -96,8 +110,8 @@ export default function Layout() {
             }
           ]}
           wordmark="5xline Inc"
-          city="Chicago"
-          timeZone="America/Chicago"
+          city="Oxnard, CA"
+          timeZone="America/Los_Angeles"
           copyright="© 2026 5xline Inc. All rights reserved."
         />
       </footer>
