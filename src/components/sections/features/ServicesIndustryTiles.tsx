@@ -39,8 +39,8 @@ const defaultItems: Industry[] = [
     facts: ["Computer scanner codes read", "Environmental control analysis", "Full system health reports"],
     imageSrc: photo(4508751),
     imageAlt: "Server aisle in a data centre",
-    beforeSrc: "photo://data centre server rack cable management before maintenance",
-    beforeAlt: "Data centre server rack before maintenance",
+    beforeSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    beforeAlt: "data centre server rack cable management before maintenance",
     href: "#contact",
   },
   {
@@ -49,8 +49,8 @@ const defaultItems: Industry[] = [
     facts: ["Synthetic oil and filter change", "Fluid top-offs and belt checks", "Comprehensive facility checkup"],
     imageSrc: photo(5824883),
     imageAlt: "Workshop floor",
-    beforeSrc: "photo://manufacturing facility equipment assembly line before maintenance",
-    beforeAlt: "Manufacturing equipment before maintenance",
+    beforeSrc: "https://img.b2bpic.net/free-photo/old-factory-hall-with-equipment-machines-workers_140725-1660.jpg",
+    beforeAlt: "Old factory hall with equipment and machines and workers",
     href: "#contact",
   },
   {
@@ -59,8 +59,8 @@ const defaultItems: Industry[] = [
     facts: ["Pad and rotor replacement", "Brake fluid flush service", "Shock and strut inspection"],
     imageSrc: photo(13961751),
     imageAlt: "Fleet of trucks from above",
-    beforeSrc: "photo://warehouse logistics inventory control before organization",
-    beforeAlt: "Logistics fleet before maintenance",
+    beforeSrc: "https://img.b2bpic.net/free-photo/multiethnic-workers-team-tracking-inventory-using-bar-code-systems_482257-131487.jpg",
+    beforeAlt: "Multiethnic workers team tracking inventory using bar code systems",
     href: "#contact",
   },
   {
@@ -69,17 +69,17 @@ const defaultItems: Industry[] = [
     facts: ["Laser wheel alignment service", "Tire tread depth evaluation", "Pressure sensor calibration"],
     imageSrc: photo(1166209),
     imageAlt: "Field at sunset",
-    beforeSrc: "photo://agricultural field irrigation system before upgrade",
-    beforeAlt: "Field machinery before service",
+    beforeSrc: "https://img.b2bpic.net/free-photo/part-old-blue-iron-water-tap-stands-outside_169016-19225.jpg",
+    beforeAlt: "Part old blue iron water tap stands outside",
     href: "#contact",
   },
 ];
 
 const fallbackBeforePhotos: Record<string, string> = {
-  "Data centres": "photo://data centre server rack cable management before maintenance",
-  "Manufacturing": "photo://manufacturing facility equipment assembly line before maintenance",
-  "Logistics": "photo://warehouse logistics inventory control before organization",
-  "Agriculture": "photo://agricultural field irrigation system before upgrade",
+  "Data centres": "https://img.b2bpic.net/free-photo/futuristic-computer-lab-equipment-row-generated-by-ai_188544-21832.jpg",
+  "Manufacturing": "https://img.b2bpic.net/free-photo/automated-car-assembly-line-plant-automotive-industry-shop-production-assembly-machines-new-car-warehouse_645730-618.jpg",
+  "Logistics": "https://img.b2bpic.net/free-photo/close-up-warehouse-view_23-2148923140.jpg",
+  "Agriculture": "https://img.b2bpic.net/free-photo/young-rice-plant-seedlings-growing-trays-edge-paddy-field_1101-3097.jpg",
 };
 
 export default function ServicesIndustryTiles({
@@ -99,7 +99,7 @@ export default function ServicesIndustryTiles({
   const beforePhoto =
     activeItem.beforeSrc ||
     fallbackBeforePhotos[activeItem.title] ||
-    "photo://vehicle part requiring repair or maintenance";
+    "https://img.b2bpic.net/free-photo/car-engine_1373-183.jpg";
 
   return (
     <section
