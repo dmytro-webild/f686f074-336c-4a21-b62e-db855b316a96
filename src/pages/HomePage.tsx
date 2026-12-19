@@ -221,7 +221,7 @@ export default function HomePage() {
             },
             {
               title: "Do I need an appointment?",
-              description: "While we accept walk-ins at our Los Angeles main repair center, scheduling in advance ensures faster turnaround."
+              description: "While we accept walk-ins at our Los Angeles main repair center, scheduling in advance or calling us at (805) 607-7765 ensures faster turnaround."
             },
             {
               title: "Are you open on weekends?",
@@ -251,6 +251,7 @@ export default function HomePage() {
         <ContactColumnWindow
           title="Contact 5xline Inc"
           address="Los Angeles Main Repair Center, Los Angeles, CA"
+          phone="(805) 607-7765"
           submitText="Send Message"
           successText="Thank you. Our team will contact you shortly."
           images={[

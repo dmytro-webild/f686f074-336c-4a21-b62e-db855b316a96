@@ -363,7 +363,7 @@ export default function OurJobsPage() {
           <Reveal variant="up" delay={0.4}>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <HydraArrowPill text="Visit Our Shop" href="/#contact" tone="lime" />
-              <HydraArrowPill text="Call Our Technicians" href="/#contact" tone="deep" />
+              <HydraArrowPill text="Call (805) 607-7765" href="tel:8056077765" tone="deep" />
             </div>
           </Reveal>
         </div>
