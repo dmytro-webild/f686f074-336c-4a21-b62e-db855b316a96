@@ -36,8 +36,22 @@ export default function HomePage() {
             text: "Visit Our Shop",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/car-repair-maintenance-theme-mechanic-uniform-working-auto-service_627829-3951.jpg"
-          imageAlt="Car repair and maintenance theme Mechanic in uniform working in auto service"
+          imageSrc="https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg"
+          imageAlt="multi location auto repair service shop center buildings in Ventura and Los Angeles"
+          locations={[
+            {
+              title: "Ventura Auto Repair Center",
+              subtitle: "Ventura Location",
+              imageSrc: "https://img.b2bpic.net/free-photo/industrial-park-factory-building-warehouse_1417-1916.jpg",
+              imageAlt: "Industrial Park, factory building, warehouse"
+            },
+            {
+              title: "Los Angeles Auto Repair Center",
+              subtitle: "Los Angeles Location",
+              imageSrc: "https://img.b2bpic.net/free-photo/cheerful-mechanic-standing-near-cars_23-2147897989.jpg",
+              imageAlt: "Cheerful mechanic standing near cars"
+            }
+          ]}
         />
       </div>
 

@@ -9,12 +9,20 @@ import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
+type LocationItem = {
+  title: string;
+  subtitle: string;
+  imageSrc: string;
+  imageAlt: string;
+};
+
 type AboutIntroStatementProps = {
   label?: string;
   title?: string;
   button?: { text: string; href: string };
   imageSrc?: string;
   imageAlt?: string;
+  locations?: LocationItem[];
   ariaLabel?: string;
   className?: string;
 };
@@ -28,6 +36,7 @@ const AboutIntroStatement = ({
   button = { text: "Learn more", href: "#about" },
   imageSrc = "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580547.jpg",
   imageAlt = "Car being taking care of in workshop",
+  locations,
   ariaLabel,
   className,
 }: AboutIntroStatementProps) => {
@@ -91,28 +100,49 @@ const AboutIntroStatement = ({
         className="relative h-[80svh] w-full lg:h-svh"
       >
         <motion.div data-nav-dark style={reduce ? undefined : { clipPath }} className="absolute inset-0 overflow-hidden will-change-[clip-path]">
-          <motion.div
-            variants={{ hidden: { scale: 1.08 }, shown: { scale: 1, transition: { duration: kit.slow, ease: kit.ease } } }}
-            className="absolute inset-0"
-          >
-            <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.2} className="absolute inset-0 aspect-auto h-full rounded-none" />
-          </motion.div>
-          <div aria-hidden="true" className="pointer-events-none absolute inset-0 grid grid-cols-4">
-            {[0, 1, 2, 3].map((column) => (
-              <div key={column} className="relative h-full">
-                <motion.div
-                  variants={{ hidden: { scaleY: 1 }, shown: { scaleY: 0, transition: { duration: kit.base, ease: wipe, delay: column * 0.05 } } }}
-                  className="absolute inset-0 origin-top bg-background"
-                />
-                {column > 0 && (
-                  <motion.div
-                    variants={{ hidden: { scaleY: 0 }, shown: { scaleY: 1, transition: { duration: kit.slow, ease: wipe, delay: 0.2 + column * 0.07 } } }}
-                    className="absolute inset-y-0 left-0 w-px origin-top bg-white/25"
-                  />
-                )}
+          {locations && locations.length > 0 ? (
+            <div className="grid h-full w-full grid-cols-1 md:grid-cols-2 gap-4 p-4 md:p-8 bg-background/30">
+              {locations.map((loc, idx) => (
+                <div key={idx} className="relative h-full min-h-[300px] overflow-hidden rounded-[var(--radius-card)] group border border-border/40">
+                  <ImageScrollParallax imageSrc={loc.imageSrc} imageAlt={loc.imageAlt} strength={0.15} className="absolute inset-0 aspect-auto h-full rounded-none" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent pointer-events-none" />
+                  <div className="absolute bottom-0 left-0 right-0 p-6 flex flex-col gap-1 text-white z-10">
+                    <span className="font-mono text-xs uppercase tracking-wider text-accent px-2.5 py-1 bg-black/60 rounded-full w-fit backdrop-blur-xs border border-accent/30">
+                      {loc.subtitle}
+                    </span>
+                    <h3 className="text-[length:var(--text-h3)] font-[family-name:var(--font-heading)] font-semibold mt-1">
+                      {loc.title}
+                    </h3>
+                  </div>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <>
+              <motion.div
+                variants={{ hidden: { scale: 1.08 }, shown: { scale: 1, transition: { duration: kit.slow, ease: kit.ease } } }}
+                className="absolute inset-0"
+              >
+                <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.2} className="absolute inset-0 aspect-auto h-full rounded-none" />
+              </motion.div>
+              <div aria-hidden="true" className="pointer-events-none absolute inset-0 grid grid-cols-4">
+                {[0, 1, 2, 3].map((column) => (
+                  <div key={column} className="relative h-full">
+                    <motion.div
+                      variants={{ hidden: { scaleY: 1 }, shown: { scaleY: 0, transition: { duration: kit.base, ease: wipe, delay: column * 0.05 } } }}
+                      className="absolute inset-0 origin-top bg-background"
+                    />
+                    {column > 0 && (
+                      <motion.div
+                        variants={{ hidden: { scaleY: 0 }, shown: { scaleY: 1, transition: { duration: kit.slow, ease: wipe, delay: 0.2 + column * 0.07 } } }}
+                        className="absolute inset-y-0 left-0 w-px origin-top bg-white/25"
+                      />
+                    )}
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
+            </>
+          )}
         </motion.div>
       </motion.div>
     </section>
