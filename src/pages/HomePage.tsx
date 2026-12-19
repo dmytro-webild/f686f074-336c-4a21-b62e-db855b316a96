@@ -22,8 +22,8 @@ export default function HomePage() {
             text: "Visit Our Shop",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/mechanic-working-workshop_1170-2527.jpg"
-          imageAlt="person working in bicycle workshop"
+          imageSrc="https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg"
+          imageAlt="Auto mechanic checking car"
           introDelay={1.7}
         />
       </div>
@@ -36,8 +36,8 @@ export default function HomePage() {
             text: "Visit Our Shop",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/modern-automobile-mechanic-composition_23-2147881852.jpg"
-          imageAlt="Modern automobile mechanic composition"
+          imageSrc="https://img.b2bpic.net/free-photo/car-repair-maintenance-theme-mechanic-uniform-working-auto-service_627829-3951.jpg"
+          imageAlt="Car repair and maintenance theme Mechanic in uniform working in auto service"
         />
       </div>
 
@@ -84,8 +84,8 @@ export default function HomePage() {
                 "Fluid levels check & top-off",
                 "Multi-point vehicle inspection"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-servicing-car-engine_1170-1359.jpg",
-              imageAlt: "Mechanic servicing car engine oil",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg",
+              imageAlt: "Car wheel with new tires close up",
               beforeSrc: "https://img.b2bpic.net/free-photo/mechanic-working-workshop_1170-2527.jpg",
               beforeAlt: "old dark car engine oil filter",
               href: "#contact"
@@ -141,15 +141,15 @@ export default function HomePage() {
               name: "Sarah M.",
               role: "Happy Driver",
               quote: "5xline Inc fixed my brake noise the same day. Transparent pricing and honest mechanics who explained everything.",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-woman-driver-travelling_1303-25698.jpg",
-              imageAlt: "Beautiful woman driver travelling"
+              imageSrc: "https://img.b2bpic.net/free-photo/happy-woman-signing-paperwork-auto-repair-shop-looking-camera_637285-11547.jpg",
+              imageAlt: "Happy woman signing paperwork at auto repair shop and looking at camera"
             },
             {
               name: "Mark W.",
               role: "Regular Visitor",
               quote: "I bring all my vehicles here for routine oil changes and tire rotations. Fast, reliable service every time.",
-              imageSrc: "https://img.b2bpic.net/free-photo/african-american-car-mechanic-shaking-hands-with-manager-auto-repair-shop_637285-4229.jpg",
-              imageAlt: "African American car mechanic shaking hands with a manager in auto repair shop"
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-choosing-car-car-showroom_1303-31980.jpg",
+              imageAlt: "Woman choosing a car in a car showroom"
             },
             {
               name: "Emily D.",
@@ -225,8 +225,8 @@ export default function HomePage() {
               imageAlt: "Male car mechanic training aprentice in the car repair shop"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-servicing-car-engine_1170-1359.jpg",
-              imageAlt: "Mechanic servicing a car engine"
+              imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg",
+              imageAlt: "Car wheel with new tires close up"
             },
             {
               imageSrc: "https://img.b2bpic.net/free-photo/mechanic-preparing-check-list_1170-1643.jpg",
