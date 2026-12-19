@@ -4,7 +4,7 @@ import { useCoverNext } from "@/components/kit/sectionNeighbour";
 import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
 import FlutedGradientBackground from "@/components/backgrounds/FlutedGradientBackground";
-import MirrorStage from "@/components/showcase/MirrorStage";
+import BeforeAfterMirrorStage from "@/components/showcase/BeforeAfterMirrorStage";
 
 type Cta = { text: string; href?: string };
 
@@ -89,12 +89,13 @@ const HeroColumnGrid = ({
       </div>
 
       <div className="absolute inset-0 z-[2]">
-        <MirrorStage
+        <BeforeAfterMirrorStage
           modelSrc={VEHICLE_MODEL_URL}
           title="5XLINE"
-          glow="#e1fcad"
+          glowBefore="#e5484d"
+          glowAfter="#cde4ff"
           scale={0.65}
-          ariaLabel="3D vehicle product with reflection"
+          ariaLabel="3D vehicle interactive before and after slider"
           className="size-full"
         />
       </div>
