@@ -42,8 +42,8 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterLimeWordmark
-          description="Ready to get your car serviced by honest automotive experts? Visit 5xline Inc today at 640 Mountain View Ave, Oxnard, CA 93030."
-          address="640 Mountain View Ave, Oxnard, CA 93030"
+          description="Ready to get your car serviced by honest automotive experts? Visit 5xline Inc today at our main repair centre in Los Angeles, CA."
+          address="Los Angeles Main Repair Center, Los Angeles, CA"
           primaryButton={{
             text: "Get Directions",
             href: "/#contact"
@@ -53,11 +53,11 @@ export default function Layout() {
               title: "Location",
               links: [
                 {
-                  text: "640 Mountain View Ave",
+                  text: "Los Angeles Main Center",
                   href: "/#contact"
                 },
                 {
-                  text: "Oxnard, CA 93030",
+                  text: "Los Angeles, CA",
                   href: "/#contact"
                 }
               ]
@@ -118,7 +118,7 @@ export default function Layout() {
             }
           ]}
           wordmark="5xline Inc"
-          city="Oxnard, CA"
+          city="Los Angeles, CA"
           timeZone="America/Los_Angeles"
           copyright="© 2026 5xline Inc. All rights reserved."
         />
