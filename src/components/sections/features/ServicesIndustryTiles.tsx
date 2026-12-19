@@ -34,6 +34,16 @@ const photo = (id: number) => `https://images.pexels.com/photos/${id}/pexels-pho
 
 const defaultItems: Industry[] = [
   {
+    title: "Car Body Repair",
+    description: "Expert car body repair, collision damage restoration, panel beating, dent & scratch repair, and precision color paint refinishing.",
+    facts: ["Collision damage & dent repair", "Body panel restoration & alignment", "Precision color match paint refinishing"],
+    imageSrc: "photo://auto body repair technician fixing damaged car panel in workshop",
+    imageAlt: "Auto body repair technician fixing damaged car panel in workshop",
+    beforeSrc: "photo://dented damaged car body collision repair before restoration",
+    beforeAlt: "Damaged dented car body before auto body repair",
+    href: "#contact",
+  },
+  {
     title: "Engine Diagnostics",
     description: "Full computer scan, error code diagnostics, sensor testing, and engine performance tuning.",
     facts: ["OBD-II scanner diagnosis", "Check engine light trouble codes", "Spark plug & ignition system test"],
@@ -76,6 +86,7 @@ const defaultItems: Industry[] = [
 ];
 
 const fallbackBeforePhotos: Record<string, string> = {
+  "Car Body Repair": "photo://dented damaged car body collision repair before restoration",
   "Engine Diagnostics": "https://img.b2bpic.net/free-photo/modern-automobile-mechanic-composition_23-2147881852.jpg",
   "Brake Repair & Service": "https://img.b2bpic.net/free-photo/car-damage-road-accident-car-insurance_1150-18101.jpg",
   "Oil & Maintenance": "https://img.b2bpic.net/free-photo/young-man-trying-repair-car_23-2148514927.jpg",
@@ -266,7 +277,7 @@ export default function ServicesIndustryTiles({
         </motion.div>
 
         {/* All Services Grid Overview */}
-        <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 pt-4">
+        <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 pt-4">
           {items.map((item, idx) => {
             const isCurrent = idx === activeIndex;
             return (
