@@ -56,10 +56,10 @@ export default function HomePage() {
                 "Check engine light trouble codes",
                 "Spark plug & ignition system test"
               ],
-              imageSrc: "photo://car engine diagnostic scan in workshop",
-              imageAlt: "Mechanic running diagnostic scan on car engine",
-              beforeSrc: "photo://dirty engine bay needing repair",
-              beforeAlt: "Dirty car engine bay before repair",
+              imageSrc: "https://img.b2bpic.net/free-photo/hands-mechanic-using-diagnostic-tool_1170-1146.jpg",
+              imageAlt: "Hands of mechanic using a diagnostic tool",
+              beforeSrc: "https://img.b2bpic.net/free-photo/close-up-man-holding-connector_23-2148254107.jpg",
+              beforeAlt: "Close-up of man holding connector",
               href: "#contact"
             },
             {
@@ -70,10 +70,10 @@ export default function HomePage() {
                 "Brake fluid flush & bleed",
                 "ABS brake safety inspection"
               ],
-              imageSrc: "photo://mechanic replacing car brake disc and pads",
-              imageAlt: "Mechanic servicing car brake pads and rotors",
-              beforeSrc: "photo://worn rusty car brake rotor disc",
-              beforeAlt: "Worn out brake rotor disc before service",
+              imageSrc: "https://img.b2bpic.net/free-photo/male-mechanic-working-shop-car_23-2150170035.jpg",
+              imageAlt: "Male mechanic working in the shop on a car",
+              beforeSrc: "https://img.b2bpic.net/free-photo/oil-truck-scrapyard-pile-waste_1172-359.jpg",
+              beforeAlt: "oil truck scrapyard pile waste",
               href: "#contact"
             },
             {
@@ -86,8 +86,8 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/mechanic-servicing-car-engine_1170-1359.jpg",
               imageAlt: "Mechanic servicing car engine oil",
-              beforeSrc: "photo://old dark car engine oil filter",
-              beforeAlt: "Used dirty engine oil filter before replacement",
+              beforeSrc: "https://img.b2bpic.net/free-photo/mechanic-working-workshop_1170-2527.jpg",
+              beforeAlt: "old dark car engine oil filter",
               href: "#contact"
             },
             {
@@ -98,10 +98,10 @@ export default function HomePage() {
                 "Tire rotation & high-speed balancing",
                 "Shocks & struts safety check"
               ],
-              imageSrc: "photo://mechanic working on car wheel alignment",
-              imageAlt: "Auto technician setting up wheel alignment",
-              beforeSrc: "photo://uneven worn out car tire tread",
-              beforeAlt: "Unevenly worn tire tread before alignment",
+              imageSrc: "https://img.b2bpic.net/free-photo/new-one-mechanic-holding-tire-repair-garage-replacement-winter-summer-tires_146671-16773.jpg",
+              imageAlt: "New one. Mechanic holding a tire at the repair garage. Replacement of winter and summer tires",
+              beforeSrc: "https://img.b2bpic.net/free-photo/off-road-car-wilderness_23-2151482980.jpg",
+              beforeAlt: "Off-road car in the wilderness",
               href: "#contact"
             }
           ]}
