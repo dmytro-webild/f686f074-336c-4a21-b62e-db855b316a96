@@ -24,7 +24,7 @@ type ContactColumnWindowProps = {
 };
 
 const defaults: Photo[] = [
-  { imageSrc: "https://images.pexels.com/photos/4254168/pexels-photo-4254168.jpeg?auto=compress&cs=tinysrgb&w=1400", imageAlt: "Engineer checking a solar array" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/female-mechanic-smiling-while-servicing-car_1170-1239.jpg", imageAlt: "Female mechanic smiling while servicing a car" },
   { imageSrc: "https://images.pexels.com/photos/414837/pexels-photo-414837.jpeg?auto=compress&cs=tinysrgb&w=1400", imageAlt: "Wind turbine on a green hill" },
 ];
 

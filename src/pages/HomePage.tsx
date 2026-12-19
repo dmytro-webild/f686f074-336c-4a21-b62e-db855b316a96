@@ -22,8 +22,8 @@ export default function HomePage() {
             text: "Visit Our Shop",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/mechanic-working-workshop_1170-2527.jpg"
-          imageAlt="person working in bicycle workshop"
+          imageSrc="https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg"
+          imageAlt="Auto mechanic checking car"
           introDelay={1.7}
         />
       </div>
@@ -36,70 +36,72 @@ export default function HomePage() {
             text: "Visit Our Shop",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/modern-automobile-mechanic-composition_23-2147881852.jpg"
-          imageAlt="Modern automobile mechanic composition"
+          imageSrc="https://img.b2bpic.net/free-photo/car-repair-maintenance-theme-mechanic-uniform-working-auto-service_627829-3951.jpg"
+          imageAlt="Car repair and maintenance theme Mechanic in uniform working in auto service"
         />
       </div>
 
       <div id="services" data-webild-section="ServicesIndustryTiles" data-webild-section-id="ServicesIndustryTiles-1" data-section="services">
         <ServicesIndustryTiles
-          title="Comprehensive Industry & Service Solutions"
+          title="Comprehensive Auto Repair Services"
+          label="OUR REPAIR SERVICES"
+          description="From computer diagnostics to complete brake and engine maintenance, our skilled mechanics ensure your vehicle stays safe and reliable."
           linkText="Visit Our Shop"
           items={[
             {
-              title: "Data centres",
-              description: "State-of-the-art diagnostic testing and server infrastructure maintenance.",
+              title: "Engine Diagnostics",
+              description: "Full computer scan, error code diagnostics, sensor testing, and engine performance tuning.",
               facts: [
-                "Computer scanner codes read",
-                "Environmental control analysis",
-                "Full system health reports"
+                "OBD-II scanner diagnosis",
+                "Check engine light trouble codes",
+                "Spark plug & ignition system test"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/mainframe-devices-racks-room-with-big-data-cyber-internet-content-neon-light-cloud-computing-server-cabinet-modern-communication-storage-hardware-system_90220-1386.jpg",
-              imageAlt: "Mainframe devices on racks in room with big data cyber internet content Neon light cloud computing server cabinet modern",
-              beforeSrc: "https://img.b2bpic.net/free-photo/lights-lifestyle-lifestyle-lights-pole-street_53876-42266.jpg",
-              beforeAlt: "lights lifestyle lifestyle lights pole street",
+              imageSrc: "https://img.b2bpic.net/free-photo/hands-mechanic-using-diagnostic-tool_1170-1146.jpg",
+              imageAlt: "Hands of mechanic using a diagnostic tool",
+              beforeSrc: "https://img.b2bpic.net/free-photo/close-up-man-holding-connector_23-2148254107.jpg",
+              beforeAlt: "Close-up of man holding connector",
               href: "#contact"
             },
             {
-              title: "Manufacturing",
-              description: "Routine machinery maintenance, filter replacements, and regular tune-ups.",
+              title: "Brake Repair & Service",
+              description: "Comprehensive brake pad replacement, rotor resurfacing, line bleeding, and ABS system repair.",
               facts: [
-                "Synthetic oil and filter change",
-                "Fluid top-offs and belt checks",
-                "Comprehensive facility checkup"
+                "Brake pad & rotor replacement",
+                "Brake fluid flush & bleed",
+                "ABS brake safety inspection"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/red-steel-tool-box-garage_613910-13498.jpg",
-              imageAlt: "Red steel tool box in a garage.",
-              beforeSrc: "https://img.b2bpic.net/free-photo/wood-shavings-machine_23-2147773752.jpg",
-              beforeAlt: "Wood shavings in machine",
+              imageSrc: "https://img.b2bpic.net/free-photo/male-mechanic-working-shop-car_23-2150170035.jpg",
+              imageAlt: "Male mechanic working in the shop on a car",
+              beforeSrc: "https://img.b2bpic.net/free-photo/oil-truck-scrapyard-pile-waste_1172-359.jpg",
+              beforeAlt: "oil truck scrapyard pile waste",
               href: "#contact"
             },
             {
-              title: "Logistics",
-              description: "Fleet safety, suspension checks, and heavy vehicle braking systems.",
+              title: "Oil & Maintenance",
+              description: "Synthetic oil changes, oil filter replacement, fluid top-offs, and 30-point safety checkups.",
               facts: [
-                "Pad and rotor replacement",
-                "Brake fluid flush service",
-                "Shock and strut inspection"
+                "Full synthetic oil & filter change",
+                "Fluid levels check & top-off",
+                "Multi-point vehicle inspection"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/white-semi-truck-driving-highway-sunset_23-2151998714.jpg",
-              imageAlt: "White semi-truck driving on a highway at sunset",
-              beforeSrc: "https://img.b2bpic.net/free-photo/engineer-woman-check-stock-details-tablet-checking-boxes-with-logistics-warehouse_181624-55541.jpg",
-              beforeAlt: "Engineer woman check stock details on tablet for checking boxes with logistics in warehouse",
-              href: "#contact"
-            },
-            {
-              title: "Agriculture",
-              description: "Precision wheel balancing, tire rotation, and field equipment alignment.",
-              facts: [
-                "Laser wheel alignment service",
-                "Tire tread depth evaluation",
-                "Pressure sensor calibration"
-              ],
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-shot-sheep-grazing-green-fields-sunset_181624-11278.jpg",
-              imageAlt: "Beautiful shot of the sheep grazing in the green fields during sunset",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg",
+              imageAlt: "Car wheel with new tires close up",
               beforeSrc: "https://img.b2bpic.net/free-photo/mechanic-working-workshop_1170-2527.jpg",
-              beforeAlt: "agricultural field irrigation system before upgrade",
+              beforeAlt: "old dark car engine oil filter",
+              href: "#contact"
+            },
+            {
+              title: "Tire & Suspension",
+              description: "Precision laser wheel alignment, tire rotation, wheel balancing, and strut/shock absorber replacement.",
+              facts: [
+                "Laser 4-wheel alignment",
+                "Tire rotation & high-speed balancing",
+                "Shocks & struts safety check"
+              ],
+              imageSrc: "https://img.b2bpic.net/free-photo/new-one-mechanic-holding-tire-repair-garage-replacement-winter-summer-tires_146671-16773.jpg",
+              imageAlt: "New one. Mechanic holding a tire at the repair garage. Replacement of winter and summer tires",
+              beforeSrc: "https://img.b2bpic.net/free-photo/off-road-car-wilderness_23-2151482980.jpg",
+              beforeAlt: "Off-road car in the wilderness",
               href: "#contact"
             }
           ]}
@@ -139,15 +141,15 @@ export default function HomePage() {
               name: "Sarah M.",
               role: "Happy Driver",
               quote: "5xline Inc fixed my brake noise the same day. Transparent pricing and honest mechanics who explained everything.",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-woman-driver-travelling_1303-25698.jpg",
-              imageAlt: "Beautiful woman driver travelling"
+              imageSrc: "https://img.b2bpic.net/free-photo/happy-woman-signing-paperwork-auto-repair-shop-looking-camera_637285-11547.jpg",
+              imageAlt: "Happy woman signing paperwork at auto repair shop and looking at camera"
             },
             {
               name: "Mark W.",
               role: "Regular Visitor",
               quote: "I bring all my vehicles here for routine oil changes and tire rotations. Fast, reliable service every time.",
-              imageSrc: "https://img.b2bpic.net/free-photo/african-american-car-mechanic-shaking-hands-with-manager-auto-repair-shop_637285-4229.jpg",
-              imageAlt: "African American car mechanic shaking hands with a manager in auto repair shop"
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-choosing-car-car-showroom_1303-31980.jpg",
+              imageAlt: "Woman choosing a car in a car showroom"
             },
             {
               name: "Emily D.",
@@ -223,8 +225,8 @@ export default function HomePage() {
               imageAlt: "Male car mechanic training aprentice in the car repair shop"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-servicing-car-engine_1170-1359.jpg",
-              imageAlt: "Mechanic servicing a car engine"
+              imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg",
+              imageAlt: "Car wheel with new tires close up"
             },
             {
               imageSrc: "https://img.b2bpic.net/free-photo/mechanic-preparing-check-list_1170-1643.jpg",
