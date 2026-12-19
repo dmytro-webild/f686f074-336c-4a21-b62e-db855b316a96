@@ -2,7 +2,7 @@ import HeroColumnGrid from "@/components/sections/hero/HeroColumnGrid";
 import AboutIntroStatement from "@/components/sections/about/AboutIntroStatement";
 import ServicesIndustryTiles from "@/components/sections/features/ServicesIndustryTiles";
 import MetricsRingPanel from "@/components/sections/metrics/MetricsRingPanel";
-import TestimonialDeepCoverflow from "@/components/sections/testimonial/TestimonialDeepCoverflow";
+import TestimonialTiltingStoryCards from "@/components/sections/testimonial/TestimonialTiltingStoryCards";
 import FaqGlyphRows from "@/components/sections/faq/FaqGlyphRows";
 import ContactColumnWindow from "@/components/sections/contact/ContactColumnWindow";
 import LoaderHairlineColumns from "@/components/loaders/LoaderHairlineColumns";
@@ -160,8 +160,9 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="testimonial" data-webild-section="TestimonialDeepCoverflow" data-webild-section-id="TestimonialDeepCoverflow-1" data-section="testimonial">
-        <TestimonialDeepCoverflow
+      <div id="testimonial" data-webild-section="TiltingStoryCards" data-webild-section-id="TiltingStoryCards-1" data-section="testimonial">
+        <TestimonialTiltingStoryCards
+          label="OUR CUSTOMER FEEDBACK"
           title="What Our Customers Say"
           description="Real feedback from local drivers who trust our vehicle care."
           items={[
