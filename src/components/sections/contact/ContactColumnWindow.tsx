@@ -14,6 +14,7 @@ type Photo = { imageSrc: string; imageAlt?: string };
 type ContactColumnWindowProps = {
   title?: string;
   address?: string;
+  phone?: string;
   submitText?: string;
   successText?: string;
   sendingText?: string;
@@ -38,6 +39,7 @@ const fieldDefs = [
 const ContactColumnWindow = ({
   title = "Start a project",
   address,
+  phone = "(805) 607-7765",
   submitText = "Send message",
   successText = "Thanks, we will be in touch soon",
   sendingText = "Sending...",
@@ -73,23 +75,46 @@ const ContactColumnWindow = ({
       <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-[clamp(2.5rem,5vw,5rem)] lg:grid-cols-2 lg:items-stretch">
         <div className="flex flex-col">
           <MaskedLineReveal tag="h2" text={title} className="text-balance text-[length:var(--text-h2)] leading-[1.1]" />
-          {address && (
-            <motion.div
-              initial={reduce ? false : { opacity: 0, y: 12 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-              transition={{ duration: kit.base, ease: kit.ease, delay: 0.1 }}
-              className="mt-4 flex items-start gap-3 rounded-[var(--radius-card)] border border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] bg-card p-4 text-foreground"
-            >
-              <svg className="mt-0.5 size-5 shrink-0 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
-              <div>
-                <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Shop Address</p>
-                <p className="mt-0.5 font-medium text-[length:var(--text-body)]">{address}</p>
-              </div>
-            </motion.div>
+          {(address || phone) && (
+            <div className="mt-4 flex flex-col gap-3 sm:flex-row">
+              {address && (
+                <motion.div
+                  initial={reduce ? false : { opacity: 0, y: 12 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+                  transition={{ duration: kit.base, ease: kit.ease, delay: 0.1 }}
+                  className="flex-1 flex items-start gap-3 rounded-[var(--radius-card)] border border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] bg-card p-4 text-foreground"
+                >
+                  <svg className="mt-0.5 size-5 shrink-0 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  <div>
+                    <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Shop Address</p>
+                    <p className="mt-0.5 font-medium text-[length:var(--text-body)]">{address}</p>
+                  </div>
+                </motion.div>
+              )}
+              {phone && (
+                <motion.div
+                  initial={reduce ? false : { opacity: 0, y: 12 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+                  transition={{ duration: kit.base, ease: kit.ease, delay: 0.12 }}
+                  className="flex-1 flex items-start gap-3 rounded-[var(--radius-card)] border border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] bg-card p-4 text-foreground"
+                >
+                  <svg className="mt-0.5 size-5 shrink-0 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                  <div>
+                    <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Phone Number</p>
+                    <a href={`tel:${phone.replace(/\D/g, "")}`} className="mt-0.5 block font-medium text-[length:var(--text-body)] hover:underline">
+                      {phone}
+                    </a>
+                  </div>
+                </motion.div>
+              )}
+            </div>
           )}
           <motion.form
             onSubmit={form.onSubmit}

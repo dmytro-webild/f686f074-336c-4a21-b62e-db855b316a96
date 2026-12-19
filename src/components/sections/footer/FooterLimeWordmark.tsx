@@ -14,6 +14,7 @@ type FooterColumn = { title: string; links: FooterLink[] };
 type FooterLimeWordmarkProps = {
   description?: string;
   address?: string;
+  phone?: string;
   primaryButton?: { text: string; href?: string };
   columns?: FooterColumn[];
   wordmark?: string;
@@ -41,6 +42,7 @@ const formatTime = (timeZone: string) => {
 const FooterLimeWordmark = ({
   description = "Start your project today. Tell us about your site and let's work together to reach your goals.",
   address,
+  phone = "(805) 607-7765",
   primaryButton = { text: "Start a project", href: "#contact" },
   columns = defaultColumns,
   wordmark = "©Studio",
@@ -88,6 +90,14 @@ const FooterLimeWordmark = ({
               <motion.div {...rise(0.05)} className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
                 <span className="text-accent font-semibold">Address: </span>
                 <span className="normal-case font-sans text-foreground text-[length:var(--text-body)]">{address}</span>
+              </motion.div>
+            )}
+            {phone && (
+              <motion.div {...rise(0.07)} className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
+                <span className="text-accent font-semibold">Phone: </span>
+                <a href={`tel:${phone.replace(/\D/g, "")}`} className="normal-case font-sans text-foreground text-[length:var(--text-body)] hover:underline">
+                  {phone}
+                </a>
               </motion.div>
             )}
             {primaryButton && (

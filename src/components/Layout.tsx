@@ -44,13 +44,14 @@ export default function Layout() {
         <FooterLimeWordmark
           description="Ready to get your car serviced by honest automotive experts? Visit 5xline Inc today at our main repair centre in Los Angeles, CA."
           address="Los Angeles Main Repair Center, Los Angeles, CA"
+          phone="(805) 607-7765"
           primaryButton={{
             text: "Get Directions",
             href: "/#contact"
           }}
           columns={[
             {
-              title: "Location",
+              title: "Location & Phone",
               links: [
                 {
                   text: "Los Angeles Main Center",
@@ -59,6 +60,10 @@ export default function Layout() {
                 {
                   text: "Los Angeles, CA",
                   href: "/#contact"
+                },
+                {
+                  text: "(805) 607-7765",
+                  href: "tel:8056077765"
                 }
               ]
             },
