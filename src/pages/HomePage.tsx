@@ -47,7 +47,7 @@ export default function HomePage() {
             },
             {
               title: "Oxnard Service Center",
-              subtitle: "Los Angeles Main Repair Center, Los Angeles, CA",
+              subtitle: "640 Mountain View Ave, Oxnard, CA 93030",
               imageSrc: "https://img.b2bpic.net/free-photo/cheerful-mechanic-standing-near-cars_23-2147897989.jpg",
               imageAlt: "Cheerful mechanic standing near cars"
             }
@@ -217,11 +217,11 @@ export default function HomePage() {
           items={[
             {
               title: "Where is your auto repair shop located?",
-              description: "Our main repair facility is located in Los Angeles, CA, with additional service facilities in Oxnard."
+              description: "Our main repair facility is located in Los Angeles, CA, with an additional service facility at 640 Mountain View Ave, Oxnard, CA 93030."
             },
             {
               title: "Do I need an appointment?",
-              description: "While we accept walk-ins at our Los Angeles main repair center, scheduling in advance or calling us at (805) 607-7765 ensures faster turnaround."
+              description: "While we accept walk-ins at our Los Angeles main repair center and Oxnard location, scheduling in advance or calling us at (805) 607-7765 ensures faster turnaround."
             },
             {
               title: "Are you open on weekends?",
@@ -250,7 +250,7 @@ export default function HomePage() {
       <div id="contact" data-webild-section="ContactColumnWindow" data-webild-section-id="ContactColumnWindow-1" data-section="contact">
         <ContactColumnWindow
           title="Contact 5xline Inc"
-          address="Los Angeles Main Repair Center, Los Angeles, CA"
+          address="640 Mountain View Ave, Oxnard, CA 93030 | Oxnard Location: 640 Mountain View Ave, Oxnard, CA 93030"
           phone="(805) 607-7765"
           submitText="Send Message"
           successText="Thank you. Our team will contact you shortly."

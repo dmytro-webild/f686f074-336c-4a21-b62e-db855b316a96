@@ -46,7 +46,7 @@ const EXAMPLE_JOBS = [
     id: "job-3",
     title: "Complete Ceramic Brake Overhaul & Rotor Resurfacing",
     category: "Brake Repair & Service",
-    location: "Oxnard Service Center",
+    location: "Oxnard Service Center (640 Mountain View Ave)",
     turnaround: "Same Day",
     vehicle: "Luxury SUV",
     beforeSrc: "https://img.b2bpic.net/free-photo/miserable-woman-crying-while-calling-help-mobile-phone-after-car-accident_637285-1089.jpg",
@@ -126,7 +126,7 @@ export default function OurJobsPage() {
 
             <Reveal variant="up" delay={0.3}>
               <p className="text-[length:var(--text-body-lg)] text-muted-foreground leading-relaxed mb-8 max-w-3xl font-[family-name:var(--font-body)]">
-                Explore real examples of automotive repair, body panel restoration, engine diagnostics, brake upgrades, and vehicle maintenance completed by our skilled mechanics at our main repair centre in Los Angeles, CA.
+                Explore real examples of automotive repair, body panel restoration, engine diagnostics, brake upgrades, and vehicle maintenance completed by our skilled mechanics at our main repair centre in Los Angeles, CA and Oxnard service center at 640 Mountain View Ave, Oxnard, CA 93030.
               </p>
             </Reveal>
 
@@ -154,8 +154,8 @@ export default function OurJobsPage() {
                 <div className="text-[length:var(--text-small)] font-[family-name:var(--font-body)] text-muted-foreground mt-1">Master Mechanics</div>
               </div>
               <div className="p-5 rounded-[var(--radius-card)] bg-card border border-border">
-                <div className="font-[family-name:var(--font-label)] text-[length:var(--text-h3)] font-semibold text-accent">LA Main Center</div>
-                <div className="text-[length:var(--text-small)] font-[family-name:var(--font-body)] text-muted-foreground mt-1">Los Angeles, CA</div>
+                <div className="font-[family-name:var(--font-label)] text-[length:var(--text-h3)] font-semibold text-accent">LA & Oxnard</div>
+                <div className="text-[length:var(--text-small)] font-[family-name:var(--font-body)] text-muted-foreground mt-1">Los Angeles & Oxnard, CA</div>
               </div>
             </div>
           </Reveal>
@@ -357,7 +357,7 @@ export default function OurJobsPage() {
           </Reveal>
           <Reveal variant="up" delay={0.3}>
             <p className="text-[length:var(--text-body-lg)] font-[family-name:var(--font-body)] text-muted-foreground leading-relaxed mb-8">
-              Whether you need collision body repair, engine diagnostics, brake maintenance, or routine servicing, our certified mechanics are here to help at our main repair centre in Los Angeles, CA.
+              Whether you need collision body repair, engine diagnostics, brake maintenance, or routine servicing, our certified mechanics are here to help at our main repair centre in Los Angeles, CA or our Oxnard location at 640 Mountain View Ave, Oxnard, CA 93030.
             </p>
           </Reveal>
           <Reveal variant="up" delay={0.4}>
