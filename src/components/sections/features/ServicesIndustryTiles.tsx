@@ -1,15 +1,24 @@
-import { useId, useRef, useState, type KeyboardEvent } from "react";
-import { motion, useInView, useReducedMotion } from "motion/react";
+import { useState } from "react";
+import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import { useImageReady, useKitMotion } from "@/components/kit/kitMotion";
+import { useKitMotion } from "@/components/kit/kitMotion";
 import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
-import { MotionMedia } from "@/components/kit/Media";
+import BeforeAfterSplitSlider from "@/components/gallery/BeforeAfterSplitSlider";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type Industry = { title: string; description?: string; facts?: string[]; imageSrc?: string; imageAlt?: string; href?: string };
+export type Industry = {
+  title: string;
+  description?: string;
+  facts?: string[];
+  imageSrc?: string;
+  imageAlt?: string;
+  beforeSrc?: string;
+  beforeAlt?: string;
+  href?: string;
+};
 
 type ServicesIndustryTilesProps = {
   label?: string;
@@ -24,167 +33,84 @@ type ServicesIndustryTilesProps = {
 const photo = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&w=800`;
 
 const defaultItems: Industry[] = [
-  { title: "Data centres", description: "Round the clock power with storage on site.", facts: ["Battery storage bridges grid dips", "Solar and storage on one contract", "Monitored daily from Rotterdam"], imageSrc: photo(4508751), imageAlt: "Server aisle in a data centre", href: "#contact" },
-  { title: "Manufacturing", description: "Rooftop solar sized to your shift pattern.", facts: ["Rooftop arrays from 200 kWp", "Load matched to shift schedules", "Installed without stopping lines"], imageSrc: photo(5824883), imageAlt: "Workshop floor", href: "#contact" },
-  { title: "Logistics", description: "Charging and power for fleets and hubs.", facts: ["Depot charging for electric trucks", "Peak shaving at busy loading hours", "Grid upgrades handled for you"], imageSrc: photo(13961751), imageAlt: "Fleet of trucks from above", href: "#contact" },
-  { title: "Agriculture", description: "Field solar that shares land with crops.", facts: ["Panels raised above working crops", "Irrigation pumps run on daytime sun", "Land leases set for 25 years"], imageSrc: photo(1166209), imageAlt: "Field at sunset", href: "#contact" },
+  {
+    title: "Data centres",
+    description: "State-of-the-art diagnostic testing and server infrastructure maintenance.",
+    facts: ["Computer scanner codes read", "Environmental control analysis", "Full system health reports"],
+    imageSrc: photo(4508751),
+    imageAlt: "Server aisle in a data centre",
+    beforeSrc: "photo://data centre server rack cable management before maintenance",
+    beforeAlt: "Data centre server rack before maintenance",
+    href: "#contact",
+  },
+  {
+    title: "Manufacturing",
+    description: "Routine machinery maintenance, filter replacements, and regular tune-ups.",
+    facts: ["Synthetic oil and filter change", "Fluid top-offs and belt checks", "Comprehensive facility checkup"],
+    imageSrc: photo(5824883),
+    imageAlt: "Workshop floor",
+    beforeSrc: "photo://manufacturing facility equipment assembly line before maintenance",
+    beforeAlt: "Manufacturing equipment before maintenance",
+    href: "#contact",
+  },
+  {
+    title: "Logistics",
+    description: "Fleet safety, suspension checks, and heavy vehicle braking systems.",
+    facts: ["Pad and rotor replacement", "Brake fluid flush service", "Shock and strut inspection"],
+    imageSrc: photo(13961751),
+    imageAlt: "Fleet of trucks from above",
+    beforeSrc: "photo://warehouse logistics inventory control before organization",
+    beforeAlt: "Logistics fleet before maintenance",
+    href: "#contact",
+  },
+  {
+    title: "Agriculture",
+    description: "Precision wheel balancing, tire rotation, and field equipment alignment.",
+    facts: ["Laser wheel alignment service", "Tire tread depth evaluation", "Pressure sensor calibration"],
+    imageSrc: photo(1166209),
+    imageAlt: "Field at sunset",
+    beforeSrc: "photo://agricultural field irrigation system before upgrade",
+    beforeAlt: "Field machinery before service",
+    href: "#contact",
+  },
 ];
 
-const strips = [0, 1, 2, 3];
-
-const columns = (count: number) => {
-  if (count <= 1) return "grid-cols-1";
-  if (count === 2) return "grid-cols-1 lg:grid-cols-2";
-  if (count === 3) return "grid-cols-1 lg:grid-cols-3";
-  return "grid-cols-1 lg:grid-cols-2 xl:grid-cols-4";
+const fallbackBeforePhotos: Record<string, string> = {
+  "Data centres": "photo://data centre server rack cable management before maintenance",
+  "Manufacturing": "photo://manufacturing facility equipment assembly line before maintenance",
+  "Logistics": "photo://warehouse logistics inventory control before organization",
+  "Agriculture": "photo://agricultural field irrigation system before upgrade",
 };
 
-type FlipCardProps = { item: Industry; index: number; linkText: string; reduce: boolean };
-
-const FlipCard = ({ item, index, linkText, reduce }: FlipCardProps) => {
-  const kit = useKitMotion();
-  const backId = useId();
-  const liRef = useRef<HTMLLIElement>(null);
-  const inView = useInView(liRef, { once: true, margin: "0px 0px -10% 0px" });
-  const ready = useImageReady(liRef, inView);
-  const [flipped, setFlipped] = useState(false);
-  const frontRef = useRef<HTMLDivElement>(null);
-  const closeRef = useRef<HTMLButtonElement>(null);
-
-  const openCard = () => {
-    setFlipped(true);
-    requestAnimationFrame(() => closeRef.current?.focus({ preventScroll: true }));
-  };
-
-  const closeCard = () => {
-    setFlipped(false);
-    requestAnimationFrame(() => frontRef.current?.focus({ preventScroll: true }));
-  };
-
-  const onFrontKey = (event: KeyboardEvent<HTMLDivElement>) => {
-    if (event.key === "Enter" || event.key === " ") {
-      event.preventDefault();
-      openCard();
-    }
-  };
-
-  const onBackKey = (event: KeyboardEvent<HTMLDivElement>) => {
-    if (event.key === "Escape") closeCard();
-  };
-
-  return (
-    <motion.li
-      ref={liRef}
-      initial={reduce ? false : "hidden"}
-      animate={reduce || (inView && ready) ? "shown" : "hidden"}
-      variants={{ hidden: { opacity: 0, y: "2rem" }, shown: { opacity: 1, y: 0, transition: { duration: kit.base, ease: kit.ease, delay: (index % 4) * 0.06 } } }}
-      className="flex"
-    >
-      <div className="relative aspect-[4/5] w-full perspective-[1400px] lg:aspect-[3/4]">
-        <div
-          className={cn(
-            "relative size-full transform-3d",
-            !reduce && "transition-transform duration-[var(--dur-slow)] ease-[var(--ease-in-out)]",
-            !reduce && flipped && "rotate-y-180"
-          )}
-        >
-          <div
-            ref={frontRef}
-            role="button"
-            tabIndex={flipped ? -1 : 0}
-            aria-expanded={flipped}
-            aria-controls={backId}
-            aria-label={`Show details for ${item.title}`}
-            aria-hidden={flipped}
-            inert={flipped}
-            onClick={openCard}
-            onKeyDown={onFrontKey}
-            className={cn(
-              "kit-card group absolute inset-0 flex cursor-pointer flex-col items-center justify-center gap-[clamp(1.25rem,2vw,2rem)] overflow-hidden p-[1rem] text-center outline-none backface-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
-              flipped && "pointer-events-none",
-              reduce && "transition-opacity duration-[var(--dur-base)] ease-[var(--ease-out)]",
-              reduce && flipped && "opacity-0"
-            )}
-          >
-            <div aria-hidden="true" className="absolute right-[1rem] top-[1rem] grid size-[2.25rem] place-items-center rounded-full bg-[color-mix(in_srgb,var(--foreground)_12%,transparent)] text-foreground transition-colors duration-[var(--dur-base)] ease-[var(--ease-out)] group-focus-visible:bg-accent group-focus-visible:text-accent-foreground lg:group-hover:bg-accent lg:group-hover:text-accent-foreground">
-              <svg viewBox="0 0 16 16" className="size-[1rem]" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round">
-                <path d="M8 2.5v11M2.5 8h11" />
-              </svg>
-            </div>
-            {item.imageSrc && (
-              <div className="relative aspect-square w-[45%] overflow-hidden">
-                <MotionMedia
-                  src={item.imageSrc}
-                  alt={item.imageAlt ?? item.title}
-                  loading="lazy"
-                  decoding="async"
-                  variants={reduce ? undefined : { hidden: { scale: 1.08 }, shown: { scale: 1, transition: { duration: kit.slow, ease: kit.ease, delay: 0.15 } } }}
-                  className="size-full object-cover"
-                />
-                <div aria-hidden="true" className="pointer-events-none absolute inset-0 grid grid-cols-4">
-                  {strips.map((strip) => (
-                    <motion.div
-                      key={strip}
-                      variants={reduce ? undefined : { hidden: { scaleY: 1 }, shown: { scaleY: 0, transition: { duration: kit.base, ease: kit.easeInOut, delay: 0.15 + strip * 0.07 } } }}
-                      initial={reduce ? { scaleY: 0 } : undefined}
-                      className="h-full origin-top bg-card"
-                    />
-                  ))}
-                </div>
-              </div>
-            )}
-            <h3 className="max-w-[16rem] text-balance text-[length:var(--text-body-lg)] font-medium leading-[1.2] tracking-[-0.04em] [overflow-wrap:anywhere]">{item.title}</h3>
-          </div>
-          <div
-            id={backId}
-            aria-hidden={!flipped}
-            inert={!flipped}
-            onKeyDown={onBackKey}
-            className={cn(
-              "absolute inset-0 flex flex-col justify-between gap-[1.25rem] overflow-hidden rounded-[var(--radius-card)] bg-deep p-[1.25rem] pt-[4rem] text-accent backface-hidden lg:p-[1.5rem] lg:pt-[4rem]",
-              !flipped && "pointer-events-none",
-              reduce ? cn("transition-opacity duration-[var(--dur-base)] ease-[var(--ease-out)]", flipped ? "opacity-100" : "opacity-0") : "rotate-y-180"
-            )}
-          >
-            <button
-              ref={closeRef}
-              type="button"
-              aria-label="Close details"
-              onClick={closeCard}
-              className="absolute right-[1rem] top-[1rem] grid size-[2.25rem] cursor-pointer place-items-center rounded-full bg-accent text-accent-foreground outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-deep"
-            >
-              <svg viewBox="0 0 16 16" aria-hidden="true" className="size-[1rem] rotate-45" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round">
-                <path d="M8 2.5v11M2.5 8h11" />
-              </svg>
-            </button>
-            <div className="flex flex-col gap-[0.75rem]">
-              <p className="text-balance text-[length:var(--text-body-lg)] font-medium leading-[1.2] tracking-[-0.04em] [overflow-wrap:anywhere]">{item.title}</p>
-              {item.description && <p className="text-balance text-[length:var(--text-small)] leading-[1.4] text-[color-mix(in_srgb,var(--accent)_72%,var(--deep))]">{item.description}</p>}
-            </div>
-            {item.facts && item.facts.length > 0 && (
-              <ul className="flex flex-col border-t border-[color-mix(in_srgb,var(--accent)_22%,transparent)]">
-                {item.facts.map((fact, factIndex) => (
-                  <li key={factIndex} className="border-b border-[color-mix(in_srgb,var(--accent)_22%,transparent)] py-[0.5rem]">
-                    <p className="text-[length:var(--text-small)] leading-[1.35]">{fact}</p>
-                  </li>
-                ))}
-              </ul>
-            )}
-            <HydraArrowPill text={linkText} href={item.href ?? "#"} tone="lime" className="self-start" />
-          </div>
-        </div>
-      </div>
-    </motion.li>
-  );
-};
-
-const ServicesIndustryTiles = ({ label, title = "Industries we serve", description, items = defaultItems, linkText = "Learn more", ariaLabel, className }: ServicesIndustryTilesProps) => {
+export default function ServicesIndustryTiles({
+  label = "OUR SERVICES",
+  title = "Comprehensive Automotive Care",
+  description,
+  items = defaultItems,
+  linkText = "Visit Our Shop",
+  ariaLabel,
+  className,
+}: ServicesIndustryTilesProps) {
   const reduce = useReducedMotion() ?? false;
   const kit = useKitMotion();
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  const activeItem = items[activeIndex] ?? items[0];
+  const beforePhoto =
+    activeItem.beforeSrc ||
+    fallbackBeforePhotos[activeItem.title] ||
+    "photo://vehicle part requiring repair or maintenance";
 
   return (
-    <section aria-label={ariaLabel ?? title ?? "Industries"} className={cn("relative overflow-x-clip bg-background py-[var(--section-space)] text-foreground", className)}>
-      <div className="mx-auto w-[var(--container)]">
+    <section
+      aria-label={ariaLabel ?? title ?? "Services"}
+      className={cn(
+        "relative overflow-x-clip bg-background py-[var(--section-space)] text-foreground",
+        className
+      )}
+    >
+      <div className="mx-auto w-[var(--container)] flex flex-col gap-[clamp(2rem,4vw,3.5rem)]">
+        {/* Section Header */}
         {(label || title || description) && (
           <div className="flex flex-col items-start gap-[clamp(1rem,1.6vw,1.5rem)] lg:flex-row lg:items-end lg:justify-between">
             <div className="flex w-full min-w-0 flex-col items-start gap-[clamp(1rem,1.6vw,1.5rem)]">
@@ -201,7 +127,7 @@ const ServicesIndustryTiles = ({ label, title = "Industries we serve", descripti
                     whileInView={{ opacity: 1 }}
                     viewport={{ once: true }}
                     transition={{ duration: kit.fast, delay: kit.fast }}
-                    className="whitespace-nowrap font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase"
+                    className="whitespace-nowrap font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-wider font-semibold"
                   >
                     {label}
                   </motion.p>
@@ -214,7 +140,7 @@ const ServicesIndustryTiles = ({ label, title = "Industries we serve", descripti
                   stagger={0.06}
                   duration={kit.base}
                   ease={kit.ease}
-                  className="max-w-[14em] text-balance text-[length:var(--text-h2)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
+                  className="max-w-[18em] text-balance text-[length:var(--text-h2)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
                 />
               )}
             </div>
@@ -232,14 +158,167 @@ const ServicesIndustryTiles = ({ label, title = "Industries we serve", descripti
           </div>
         )}
 
-        <ul className={cn("mt-[clamp(1.5rem,3vw,3rem)] grid gap-[0.5rem]", columns(items.length))}>
-          {items.map((item, index) => (
-            <FlipCard key={index} item={item} index={index} linkText={linkText} reduce={reduce} />
-          ))}
-        </ul>
+        {/* Service Selector Tabs */}
+        <div className="flex flex-wrap items-center gap-2 border-b border-[color-mix(in_srgb,var(--foreground)_12%,transparent)] pb-4">
+          {items.map((item, idx) => {
+            const isActive = idx === activeIndex;
+            return (
+              <button
+                key={idx}
+                type="button"
+                onClick={() => setActiveIndex(idx)}
+                className={cn(
+                  "cursor-pointer rounded-[var(--radius-button)] px-4 py-2 font-[family-name:var(--font-label)] text-[length:var(--text-label)] font-semibold uppercase transition-all duration-200 outline-none focus-visible:ring-2 focus-visible:ring-accent",
+                  isActive
+                    ? "bg-accent text-accent-foreground shadow-md"
+                    : "bg-card text-muted-foreground hover:bg-[color-mix(in_srgb,var(--card)_80%,var(--foreground))] hover:text-foreground"
+                )}
+              >
+                {item.title}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Before / After Slider Showcase Section */}
+        <motion.div
+          key={activeIndex}
+          initial={reduce ? false : { opacity: 0, y: "1.5rem" }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: kit.base, ease: kit.ease }}
+          className="grid gap-[1.5rem] lg:grid-cols-12 lg:items-stretch"
+        >
+          {/* Before & After Slider Column (Dedicated area in flow) */}
+          <div className="lg:col-span-7 flex items-center">
+            <BeforeAfterSplitSlider
+              beforeSrc={beforePhoto}
+              afterSrc={activeItem.imageSrc || photo(4508751)}
+              beforeAlt={activeItem.beforeAlt || `${activeItem.title} before repair`}
+              afterAlt={activeItem.imageAlt || `${activeItem.title} after repair`}
+              beforeLabel="Before Service"
+              afterLabel="After Service"
+              initial={50}
+              ariaLabel={`Compare before and after for ${activeItem.title}`}
+              className="w-full"
+            />
+          </div>
+
+          {/* Active Service Details Card */}
+          <div className="lg:col-span-5 flex flex-col justify-between gap-[1.5rem] rounded-[var(--radius-card)] bg-card border border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] p-[clamp(1.25rem,2.5vw,2rem)] text-foreground">
+            <div className="flex flex-col gap-[1rem]">
+              <div className="flex items-center justify-between gap-2">
+                <span className="font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-wider text-accent">
+                  Service Comparison
+                </span>
+                <span className="rounded-full bg-[color-mix(in_srgb,var(--accent)_15%,transparent)] px-2.5 py-0.5 font-[family-name:var(--font-label)] text-[length:var(--text-label)] text-accent">
+                  0{activeIndex + 1} / 0{items.length}
+                </span>
+              </div>
+
+              <h3 className="text-balance text-[length:var(--text-h3)] font-[family-name:var(--font-heading)] font-semibold leading-[1.2] tracking-[var(--heading-tracking)]">
+                {activeItem.title}
+              </h3>
+
+              {activeItem.description && (
+                <p className="text-[length:var(--text-body)] leading-[1.5] text-muted-foreground">
+                  {activeItem.description}
+                </p>
+              )}
+
+              {activeItem.facts && activeItem.facts.length > 0 && (
+                <div className="mt-2 flex flex-col gap-2">
+                  <span className="font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-wider text-muted-foreground">
+                    Included Services:
+                  </span>
+                  <ul className="flex flex-col border-t border-[color-mix(in_srgb,var(--foreground)_12%,transparent)]">
+                    {activeItem.facts.map((fact, factIndex) => (
+                      <li
+                        key={factIndex}
+                        className="flex items-center gap-2 border-b border-[color-mix(in_srgb,var(--foreground)_12%,transparent)] py-2 text-[length:var(--text-small)]"
+                      >
+                        <svg
+                          viewBox="0 0 16 16"
+                          className="size-4 shrink-0 text-accent"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        >
+                          <path d="M13.25 4.75L6 12L2.75 8.75" />
+                        </svg>
+                        <span>{fact}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+
+            <div className="pt-2">
+              <HydraArrowPill
+                text={linkText}
+                href={activeItem.href ?? "#contact"}
+                tone="lime"
+              />
+            </div>
+          </div>
+        </motion.div>
+
+        {/* All Services Grid Overview */}
+        <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 pt-4">
+          {items.map((item, idx) => {
+            const isCurrent = idx === activeIndex;
+            return (
+              <div
+                key={idx}
+                onClick={() => setActiveIndex(idx)}
+                className={cn(
+                  "kit-card group cursor-pointer flex flex-col justify-between gap-4 p-5 transition-all duration-300 border outline-none",
+                  isCurrent
+                    ? "border-accent ring-1 ring-accent/50 bg-[color-mix(in_srgb,var(--card)_90%,var(--accent))]"
+                    : "border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] hover:border-accent/40"
+                )}
+              >
+                <div className="flex flex-col gap-2">
+                  <div className="flex items-center justify-between">
+                    <span className="font-[family-name:var(--font-label)] text-[length:var(--text-label)] text-muted-foreground">
+                      0{idx + 1}
+                    </span>
+                    {isCurrent && (
+                      <span className="rounded-full bg-accent px-2 py-0.5 text-[10px] font-bold uppercase text-accent-foreground">
+                        Active Preview
+                      </span>
+                    )}
+                  </div>
+                  <h4 className="text-[length:var(--text-body-lg)] font-[family-name:var(--font-heading)] font-medium leading-[1.2]">
+                    {item.title}
+                  </h4>
+                  {item.description && (
+                    <p className="text-[length:var(--text-small)] text-muted-foreground line-clamp-2">
+                      {item.description}
+                    </p>
+                  )}
+                </div>
+
+                <div className="flex items-center justify-between pt-2 border-t border-[color-mix(in_srgb,var(--foreground)_10%,transparent)] text-[length:var(--text-label)] font-[family-name:var(--font-label)] font-semibold uppercase text-accent">
+                  <span>Compare Slider</span>
+                  <svg
+                    viewBox="0 0 16 16"
+                    className="size-4 transition-transform duration-200 group-hover:translate-x-1"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                  >
+                    <path d="M3 8h10M9 4l4 4-4 4" />
+                  </svg>
+                </div>
+              </div>
+            );
+          })}
+        </div>
       </div>
     </section>
   );
-};
-
-export default ServicesIndustryTiles;
+}

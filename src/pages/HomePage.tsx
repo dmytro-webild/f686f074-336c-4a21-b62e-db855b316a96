@@ -43,55 +43,63 @@ export default function HomePage() {
 
       <div id="services" data-webild-section="ServicesIndustryTiles" data-webild-section-id="ServicesIndustryTiles-1" data-section="services">
         <ServicesIndustryTiles
-          title="Comprehensive Automotive Care"
+          title="Comprehensive Industry & Service Solutions"
           linkText="Visit Our Shop"
           items={[
             {
-              title: "Engine Diagnostics",
-              description: "State-of-the-art diagnostic testing to identify issues fast.",
+              title: "Data centres",
+              description: "State-of-the-art diagnostic testing and server infrastructure maintenance.",
               facts: [
                 "Computer scanner codes read",
-                "Check engine light analysis",
-                "Full engine health reports"
+                "Environmental control analysis",
+                "Full system health reports"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/attentive-mechanic-working-laptop_1170-1546.jpg",
-              imageAlt: "Attentive mechanic working on laptop",
+              imageSrc: "https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&w=800",
+              imageAlt: "Server aisle in a data centre",
+              beforeSrc: "photo://data centre server rack cable management before maintenance",
+              beforeAlt: "Data centre server rack before maintenance",
               href: "#contact"
             },
             {
-              title: "Routine Maintenance",
-              description: "Oil changes, filter replacements, and regular tune-ups.",
+              title: "Manufacturing",
+              description: "Routine machinery maintenance, filter replacements, and regular tune-ups.",
               facts: [
                 "Synthetic oil and filter change",
                 "Fluid top-offs and belt checks",
-                "Comprehensive vehicle checkup"
+                "Comprehensive facility checkup"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/technician-checking-vehicle-bottom_23-2147897952.jpg",
-              imageAlt: "Technician checking vehicle bottom",
+              imageSrc: "https://images.pexels.com/photos/5824883/pexels-photo-5824883.jpeg?auto=compress&w=800",
+              imageAlt: "Workshop floor",
+              beforeSrc: "photo://manufacturing facility equipment assembly line before maintenance",
+              beforeAlt: "Manufacturing equipment before maintenance",
               href: "#contact"
             },
             {
-              title: "Brake & Suspension",
-              description: "Ensure your safety with complete brake system checks.",
+              title: "Logistics",
+              description: "Fleet safety, suspension checks, and heavy vehicle braking systems.",
               facts: [
                 "Pad and rotor replacement",
                 "Brake fluid flush service",
                 "Shock and strut inspection"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-changing-brake-discs-car-service_1303-26909.jpg",
-              imageAlt: "Mechanic changing brake discs in car service",
+              imageSrc: "https://images.pexels.com/photos/13961751/pexels-photo-13961751.jpeg?auto=compress&w=800",
+              imageAlt: "Fleet of trucks from above",
+              beforeSrc: "photo://warehouse logistics inventory control before organization",
+              beforeAlt: "Logistics fleet before maintenance",
               href: "#contact"
             },
             {
-              title: "Tire & Alignment",
-              description: "Precision wheel balancing and tire rotation services.",
+              title: "Agriculture",
+              description: "Precision wheel balancing, tire rotation, and field equipment alignment.",
               facts: [
                 "Laser wheel alignment service",
                 "Tire tread depth evaluation",
                 "Pressure sensor calibration"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-mechanic-working_23-2148327597.jpg",
-              imageAlt: "Front view male mechanic working",
+              imageSrc: "https://images.pexels.com/photos/1166209/pexels-photo-1166209.jpeg?auto=compress&w=800",
+              imageAlt: "Field at sunset",
+              beforeSrc: "photo://agricultural field irrigation system before upgrade",
+              beforeAlt: "Field machinery before service",
               href: "#contact"
             }
           ]}
