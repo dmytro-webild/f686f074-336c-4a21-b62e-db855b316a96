@@ -36,20 +36,20 @@ export default function HomePage() {
             text: "Visit Our Shop",
             href: "#contact"
           }}
-          imageSrc="photo://multi location auto repair service shop center buildings in Ventura and Los Angeles"
-          imageAlt="Multi-location auto repair service shop locations in Ventura and Los Angeles"
+          imageSrc="https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg"
+          imageAlt="multi location auto repair service shop center buildings in Ventura and Los Angeles"
           locations={[
             {
               title: "Ventura Auto Repair Center",
               subtitle: "Ventura Location",
-              imageSrc: "photo://modern auto repair shop building location in Ventura",
-              imageAlt: "5xline Inc Ventura auto repair shop location building"
+              imageSrc: "https://img.b2bpic.net/free-photo/industrial-park-factory-building-warehouse_1417-1916.jpg",
+              imageAlt: "Industrial Park, factory building, warehouse"
             },
             {
               title: "Los Angeles Auto Repair Center",
               subtitle: "Los Angeles Location",
-              imageSrc: "photo://modern auto repair service facility building in Los Angeles",
-              imageAlt: "5xline Inc Los Angeles auto repair service location building"
+              imageSrc: "https://img.b2bpic.net/free-photo/cheerful-mechanic-standing-near-cars_23-2147897989.jpg",
+              imageAlt: "Cheerful mechanic standing near cars"
             }
           ]}
         />
