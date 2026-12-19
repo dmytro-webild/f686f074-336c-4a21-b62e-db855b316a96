@@ -70,7 +70,7 @@ const NavbarBoxLinks = ({
       >
         <div className="mx-auto flex w-[var(--container)] items-start justify-between gap-[1rem]">
           <div className="flex min-w-0 flex-1 items-center justify-between gap-[2rem] rounded-[0.5rem] bg-card p-[1rem] text-card-foreground lg:flex-none lg:justify-start lg:py-[1.25rem]">
-            <a href="#" className="flex min-w-0 shrink-0 items-center">
+            <a href="/" className="flex min-w-0 shrink-0 items-center">
               {logo}
             </a>
             {navItems.length > 0 && (

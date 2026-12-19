@@ -11,24 +11,28 @@ export default function Layout() {
           navItems={[
             {
               name: "About Us",
-              href: "#about"
+              href: "/#about"
             },
             {
               name: "Services",
-              href: "#services"
+              href: "/#services"
+            },
+            {
+              name: "Our Jobs",
+              href: "/our-jobs"
             },
             {
               name: "Testimonials",
-              href: "#testimonial"
+              href: "/#testimonial"
             },
             {
               name: "FAQ",
-              href: "#faq"
+              href: "/#faq"
             }
           ]}
           primaryButton={{
             text: "Visit Our Shop",
-            href: "#contact"
+            href: "/#contact"
           }}
           introDelay={1.7}
         />
@@ -42,7 +46,7 @@ export default function Layout() {
           address="640 Mountain View Ave, Oxnard, CA 93030"
           primaryButton={{
             text: "Get Directions",
-            href: "#contact"
+            href: "/#contact"
           }}
           columns={[
             {
@@ -50,11 +54,11 @@ export default function Layout() {
               links: [
                 {
                   text: "640 Mountain View Ave",
-                  href: "#contact"
+                  href: "/#contact"
                 },
                 {
                   text: "Oxnard, CA 93030",
-                  href: "#contact"
+                  href: "/#contact"
                 }
               ]
             },
@@ -63,31 +67,35 @@ export default function Layout() {
               links: [
                 {
                   text: "Home",
-                  href: "#hero"
+                  href: "/"
                 },
                 {
                   text: "About Us",
-                  href: "#about"
+                  href: "/#about"
                 },
                 {
                   text: "Services",
-                  href: "#services"
+                  href: "/#services"
+                },
+                {
+                  text: "Our Jobs",
+                  href: "/our-jobs"
                 },
                 {
                   text: "Performance",
-                  href: "#metrics"
+                  href: "/#metrics"
                 },
                 {
                   text: "Reviews",
-                  href: "#testimonial"
+                  href: "/#testimonial"
                 },
                 {
                   text: "FAQ",
-                  href: "#faq"
+                  href: "/#faq"
                 },
                 {
                   text: "Contact",
-                  href: "#contact"
+                  href: "/#contact"
                 }
               ]
             },
