@@ -84,7 +84,7 @@ export default function HomePage() {
                 "Fluid levels check & top-off",
                 "Multi-point vehicle inspection"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg?_wi=2",
               imageAlt: "Car wheel with new tires close up",
               beforeSrc: "https://img.b2bpic.net/free-photo/mechanic-working-workshop_1170-2527.jpg",
               beforeAlt: "old dark car engine oil filter",
@@ -225,7 +225,7 @@ export default function HomePage() {
               imageAlt: "Male car mechanic training aprentice in the car repair shop"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg?_wi=3",
               imageAlt: "Car wheel with new tires close up"
             },
             {
