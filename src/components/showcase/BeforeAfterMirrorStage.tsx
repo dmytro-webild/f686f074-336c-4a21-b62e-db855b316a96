@@ -34,13 +34,16 @@ const prepareBefore = (model: THREE.Object3D): THREE.Object3D => {
             const y = posAttr.getY(i);
             const z = posAttr.getZ(i);
 
-            // Apply crash dent & crumple deformation on front bumper, fender, hood & doors
-            if (z > 0.05 || Math.abs(x) > 0.35) {
-              const dentWave = Math.sin(x * 14.0 + z * 9.0) * Math.cos(y * 11.0) * 0.075;
-              const sideImpact = Math.sin(z * 18.0) * 0.04;
-              posAttr.setX(i, x + dentWave * 0.6 + sideImpact);
-              posAttr.setY(i, y - Math.abs(dentWave) * 0.45);
-              posAttr.setZ(i, z - Math.abs(dentWave) * 0.85);
+            // Apply crash dent & crumple deformation specifically to side panels, fender & doors
+            if (Math.abs(x) > 0.25 || (Math.abs(x) > 0.15 && y > 0.08 && y < 0.75)) {
+              const sideSign = Math.sign(x) || 1;
+              const indent = Math.sin(z * 7.0 + y * 5.0) * Math.cos(z * 3.5) * 0.075 + Math.sin(z * 14.0) * 0.03;
+              const crease = Math.max(0, 1.0 - Math.abs(y - 0.35) * 3.2) * 0.055;
+              const dentDepth = Math.abs(indent) + crease;
+
+              posAttr.setX(i, x - sideSign * dentDepth * 0.85);
+              posAttr.setY(i, y + indent * 0.2);
+              posAttr.setZ(i, z + Math.sin(x * 8.0 + z * 4.0) * 0.03);
             }
           }
           posAttr.needsUpdate = true;
@@ -51,10 +54,12 @@ const prepareBefore = (model: THREE.Object3D): THREE.Object3D => {
       if (mesh.material) {
         const cloneMat = (mat: THREE.Material) => {
           const m = mat.clone() as THREE.MeshStandardMaterial;
-          if ("roughness" in m) m.roughness = 0.95;
-          if ("metalness" in m) m.metalness = 0.08;
-          if ("color" in m && m.color) {
-            m.color = new THREE.Color("#4a3b32");
+          // Preserve the original car body color so it's the exact same car
+          if ("roughness" in m && typeof m.roughness === "number") {
+            m.roughness = Math.min(0.85, m.roughness + 0.35);
+          }
+          if ("metalness" in m && typeof m.metalness === "number") {
+            m.metalness = Math.max(0.1, m.metalness * 0.6);
           }
           return m;
         };
