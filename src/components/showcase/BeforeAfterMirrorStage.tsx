@@ -23,20 +23,46 @@ const prepareBefore = (model: THREE.Object3D): THREE.Object3D => {
   const cloned = model.clone(true);
   cloned.traverse((node) => {
     const mesh = node as THREE.Mesh;
-    if (mesh.isMesh && mesh.material) {
-      const cloneMat = (mat: THREE.Material) => {
-        const m = mat.clone() as THREE.MeshStandardMaterial;
-        if ("roughness" in m) m.roughness = Math.min(1, (m.roughness ?? 0.5) * 2.2 + 0.35);
-        if ("metalness" in m) m.metalness = (m.metalness ?? 0.8) * 0.15;
-        if ("color" in m && m.color) {
-          m.color = m.color.clone().multiplyScalar(0.45);
+    if (mesh.isMesh) {
+      if (mesh.geometry) {
+        mesh.geometry = mesh.geometry.clone();
+        const posAttr = mesh.geometry.attributes.position;
+        if (posAttr) {
+          const count = posAttr.count;
+          for (let i = 0; i < count; i++) {
+            const x = posAttr.getX(i);
+            const y = posAttr.getY(i);
+            const z = posAttr.getZ(i);
+
+            // Apply crash dent & crumple deformation on front bumper, fender, hood & doors
+            if (z > 0.05 || Math.abs(x) > 0.35) {
+              const dentWave = Math.sin(x * 14.0 + z * 9.0) * Math.cos(y * 11.0) * 0.075;
+              const sideImpact = Math.sin(z * 18.0) * 0.04;
+              posAttr.setX(i, x + dentWave * 0.6 + sideImpact);
+              posAttr.setY(i, y - Math.abs(dentWave) * 0.45);
+              posAttr.setZ(i, z - Math.abs(dentWave) * 0.85);
+            }
+          }
+          posAttr.needsUpdate = true;
+          mesh.geometry.computeVertexNormals();
         }
-        return m;
-      };
-      if (Array.isArray(mesh.material)) {
-        mesh.material = mesh.material.map(cloneMat);
-      } else {
-        mesh.material = cloneMat(mesh.material);
+      }
+
+      if (mesh.material) {
+        const cloneMat = (mat: THREE.Material) => {
+          const m = mat.clone() as THREE.MeshStandardMaterial;
+          if ("roughness" in m) m.roughness = 0.95;
+          if ("metalness" in m) m.metalness = 0.08;
+          if ("color" in m && m.color) {
+            m.color = new THREE.Color("#4a3b32");
+          }
+          return m;
+        };
+        if (Array.isArray(mesh.material)) {
+          mesh.material = mesh.material.map(cloneMat);
+        } else {
+          mesh.material = cloneMat(mesh.material);
+        }
       }
     }
   });
@@ -48,8 +74,8 @@ export default function BeforeAfterMirrorStage({
   title = "5XLINE",
   glowBefore = "#e5484d",
   glowAfter = "#cde4ff",
-  beforeLabel = "Before Service",
-  afterLabel = "After Restoration",
+  beforeLabel = "Damaged (Before)",
+  afterLabel = "Restored (After)",
   initialPos = 50,
   scale = 0.65,
   ariaLabel = "3D vehicle interactive before and after slider",

@@ -39,8 +39,8 @@ const defaultItems: Industry[] = [
     facts: ["OBD-II scanner diagnosis", "Check engine light trouble codes", "Spark plug & ignition system test"],
     imageSrc: "https://img.b2bpic.net/free-photo/car-mechanic-using-laptop-while-running-engine-diagnostic-repair-shop_637285-11553.jpg",
     imageAlt: "Car mechanic using laptop while running engine diagnostic at repair shop",
-    beforeSrc: "https://img.b2bpic.net/free-photo/top-view-woman-repairing-car_23-2150171263.jpg",
-    beforeAlt: "Top view woman repairing car",
+    beforeSrc: "https://img.b2bpic.net/free-photo/car-mechanic-using-laptop-while-running-engine-diagnostic-repair-shop_637285-11553.jpg",
+    beforeAlt: "damaged car engine bay broken auto repair",
     href: "#contact",
   },
   {
@@ -49,8 +49,8 @@ const defaultItems: Industry[] = [
     facts: ["Brake pad & rotor replacement", "Brake fluid flush & bleed", "ABS brake safety inspection"],
     imageSrc: "https://img.b2bpic.net/free-photo/auto-mechanic-cleaning-car-s-air-filter-with-air-blow-gun-workshop_637285-4217.jpg",
     imageAlt: "Auto mechanic cleaning cars air filter with air blow gun in a workshop",
-    beforeSrc: "https://img.b2bpic.net/free-photo/female-mechanic-repairing-car_1170-1408.jpg",
-    beforeAlt: "Female mechanic repairing a car",
+    beforeSrc: "https://img.b2bpic.net/free-photo/front-view-woman-car_23-2148258069.jpg",
+    beforeAlt: "Front view of woman and car",
     href: "#contact",
   },
   {
@@ -59,8 +59,8 @@ const defaultItems: Industry[] = [
     facts: ["Full synthetic oil & filter change", "Fluid levels check & top-off", "Multi-point vehicle inspection"],
     imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg?_wi=1",
     imageAlt: "Car wheel with new tires close up",
-    beforeSrc: "https://img.b2bpic.net/free-photo/mid-adult-mechanic-examining-car-engine-while-using-lamp-auto-repair-shop_637285-4291.jpg",
-    beforeAlt: "Mid adult mechanic examining car engine while using a lamp in auto repair shop",
+    beforeSrc: "https://img.b2bpic.net/free-photo/car-mechanic-using-laptop-while-running-engine-diagnostic-repair-shop_637285-11553.jpg",
+    beforeAlt: "dirty broken car under hood before maintenance",
     href: "#contact",
   },
   {
@@ -69,17 +69,17 @@ const defaultItems: Industry[] = [
     facts: ["Laser 4-wheel alignment", "Tire rotation & high-speed balancing", "Shocks & struts safety check"],
     imageSrc: "https://img.b2bpic.net/free-photo/male-car-mechanic-working-car-repair-shop_23-2150367555.jpg",
     imageAlt: "Male car mechanic working in the car repair shop",
-    beforeSrc: "https://img.b2bpic.net/free-photo/off-road-car-wilderness_23-2151482983.jpg",
-    beforeAlt: "Off-road car in the wilderness",
+    beforeSrc: "https://img.b2bpic.net/free-photo/insurance-agent-working-site-car-accident-claim-process-people-car-insurance-claim_1150-18107.jpg",
+    beforeAlt: "Insurance agent working during on site car accident claim process, people and car insurance claim",
     href: "#contact",
   },
 ];
 
 const fallbackBeforePhotos: Record<string, string> = {
-  "Engine Diagnostics": "https://img.b2bpic.net/free-photo/mechanic-servicing-car-engine_1170-1283.jpg",
-  "Brake Repair & Service": "https://img.b2bpic.net/free-photo/mechanic-preparing-check-list_1170-1647.jpg",
-  "Oil & Maintenance": "https://img.b2bpic.net/free-photo/four-wrenches-repair-tools-leaning-hood-automobile-silver-colored_146671-16574.jpg",
-  "Tire & Suspension": "https://img.b2bpic.net/free-photo/abstract-metallic-surface-close-up_23-2148846142.jpg",
+  "Engine Diagnostics": "https://img.b2bpic.net/free-photo/modern-automobile-mechanic-composition_23-2147881852.jpg",
+  "Brake Repair & Service": "https://img.b2bpic.net/free-photo/car-damage-road-accident-car-insurance_1150-18101.jpg",
+  "Oil & Maintenance": "https://img.b2bpic.net/free-photo/young-man-trying-repair-car_23-2148514927.jpg",
+  "Tire & Suspension": "https://img.b2bpic.net/free-photo/stopped-white-car-with-punctured-tire-roadside_651396-2014.jpg",
 };
 
 export default function ServicesIndustryTiles({
