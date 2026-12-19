@@ -22,7 +22,7 @@ export default function HomePage() {
             text: "Visit Our Shop",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg?_wi=1"
           imageAlt="Auto mechanic checking car"
           introDelay={1.7}
         />
@@ -36,7 +36,7 @@ export default function HomePage() {
             text: "Visit Our Shop",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg?_wi=2"
           imageAlt="multi location auto repair service shop center buildings in Ventura and Los Angeles"
           locations={[
             {
