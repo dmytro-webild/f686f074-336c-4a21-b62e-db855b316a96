@@ -36,8 +36,22 @@ export default function HomePage() {
             text: "Visit Our Shop",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/car-repair-maintenance-theme-mechanic-uniform-working-auto-service_627829-3951.jpg"
-          imageAlt="Car repair and maintenance theme Mechanic in uniform working in auto service"
+          imageSrc="photo://multi location auto repair service shop center buildings in Ventura and Los Angeles"
+          imageAlt="Multi-location auto repair service shop locations in Ventura and Los Angeles"
+          locations={[
+            {
+              title: "Ventura Auto Repair Center",
+              subtitle: "Ventura Location",
+              imageSrc: "photo://modern auto repair shop building location in Ventura",
+              imageAlt: "5xline Inc Ventura auto repair shop location building"
+            },
+            {
+              title: "Los Angeles Auto Repair Center",
+              subtitle: "Los Angeles Location",
+              imageSrc: "photo://modern auto repair service facility building in Los Angeles",
+              imageAlt: "5xline Inc Los Angeles auto repair service location building"
+            }
+          ]}
         />
       </div>
 
