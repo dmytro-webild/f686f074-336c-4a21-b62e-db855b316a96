@@ -47,35 +47,35 @@ const defaultItems: TestimonialItem[] = [
     name: "Sarah M.",
     role: "Happy Driver",
     quote: "5xline Inc fixed my brake noise the same day. Transparent pricing and honest mechanics who explained everything.",
-    imageSrc: "https://img.b2bpic.net/free-photo/happy-woman-signing-paperwork-auto-repair-shop-looking-camera_637285-11547.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/happy-woman-signing-paperwork-auto-repair-shop-looking-camera_637285-11547.jpg?_wi=1",
     imageAlt: "Happy woman signing paperwork at auto repair shop and looking at camera"
   },
   {
     name: "Mark W.",
     role: "Regular Visitor",
     quote: "I bring all my vehicles here for routine oil changes and tire rotations. Fast, reliable service every time.",
-    imageSrc: "https://img.b2bpic.net/free-photo/woman-choosing-car-car-showroom_1303-31980.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/woman-choosing-car-car-showroom_1303-31980.jpg?_wi=1",
     imageAlt: "Woman choosing a car in a car showroom"
   },
   {
     name: "Emily D.",
     role: "Safety Conscious",
     quote: "They performed a full safety inspection before my road trip. The vehicle ran perfectly for thousands of miles.",
-    imageSrc: "https://img.b2bpic.net/free-photo/front-view-smiley-woman-posing_23-2150171294.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/front-view-smiley-woman-posing_23-2150171294.jpg?_wi=1",
     imageAlt: "Front view smiley woman posing"
   },
   {
     name: "Robert T.",
     role: "Tech Enthusiast",
     quote: "Accurate computer diagnostics solved my engine check light issue fast. Honest pricing and skilled service.",
-    imageSrc: "https://img.b2bpic.net/free-photo/man-isolated-showing-emotions-end-gestures_1303-30107.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/man-isolated-showing-emotions-end-gestures_1303-30107.jpg?_wi=1",
     imageAlt: "mechanic holding a wrench"
   },
   {
     name: "Jessica B.",
     role: "Longtime Client",
     quote: "Been bringing my car here for years. Fair quotes, expert transmission repair, and friendly service always.",
-    imageSrc: "https://img.b2bpic.net/free-photo/expert-informs-woman-car-motor-costs_482257-96392.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/expert-informs-woman-car-motor-costs_482257-96392.jpg?_wi=1",
     imageAlt: "Expert informs woman of car motor costs"
   }
 ];
