@@ -57,7 +57,7 @@ const defaultItems: Industry[] = [
     title: "Oil & Maintenance",
     description: "Synthetic oil changes, oil filter replacement, fluid top-offs, and 30-point safety checkups.",
     facts: ["Full synthetic oil & filter change", "Fluid levels check & top-off", "Multi-point vehicle inspection"],
-    imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg?_wi=1",
     imageAlt: "Car wheel with new tires close up",
     beforeSrc: "https://img.b2bpic.net/free-photo/mid-adult-mechanic-examining-car-engine-while-using-lamp-auto-repair-shop_637285-4291.jpg",
     beforeAlt: "Mid adult mechanic examining car engine while using a lamp in auto repair shop",
