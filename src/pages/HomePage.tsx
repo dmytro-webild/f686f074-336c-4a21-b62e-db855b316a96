@@ -56,10 +56,10 @@ export default function HomePage() {
                 "Body panel restoration & alignment",
                 "Precision color match paint refinishing"
               ],
-              imageSrc: "photo://auto body repair technician fixing damaged car panel in workshop",
-              imageAlt: "Auto body repair technician fixing damaged car panel in workshop",
-              beforeSrc: "photo://dented damaged car body collision repair before restoration",
-              beforeAlt: "Damaged dented car body before auto body repair",
+              imageSrc: "https://img.b2bpic.net/free-photo/employees-working-together-fix-car_482257-76242.jpg",
+              imageAlt: "Employees working together to fix car",
+              beforeSrc: "https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg",
+              beforeAlt: "dented damaged car body collision repair before restoration",
               href: "#contact"
             },
             {
