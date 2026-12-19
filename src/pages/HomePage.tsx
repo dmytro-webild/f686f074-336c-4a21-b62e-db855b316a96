@@ -54,10 +54,10 @@ export default function HomePage() {
                 "Environmental control analysis",
                 "Full system health reports"
               ],
-              imageSrc: "https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&w=800",
-              imageAlt: "Server aisle in a data centre",
-              beforeSrc: "photo://data centre server rack cable management before maintenance",
-              beforeAlt: "Data centre server rack before maintenance",
+              imageSrc: "https://img.b2bpic.net/free-photo/mainframe-devices-racks-room-with-big-data-cyber-internet-content-neon-light-cloud-computing-server-cabinet-modern-communication-storage-hardware-system_90220-1386.jpg",
+              imageAlt: "Mainframe devices on racks in room with big data cyber internet content Neon light cloud computing server cabinet modern",
+              beforeSrc: "https://img.b2bpic.net/free-photo/lights-lifestyle-lifestyle-lights-pole-street_53876-42266.jpg",
+              beforeAlt: "lights lifestyle lifestyle lights pole street",
               href: "#contact"
             },
             {
@@ -68,10 +68,10 @@ export default function HomePage() {
                 "Fluid top-offs and belt checks",
                 "Comprehensive facility checkup"
               ],
-              imageSrc: "https://images.pexels.com/photos/5824883/pexels-photo-5824883.jpeg?auto=compress&w=800",
-              imageAlt: "Workshop floor",
-              beforeSrc: "photo://manufacturing facility equipment assembly line before maintenance",
-              beforeAlt: "Manufacturing equipment before maintenance",
+              imageSrc: "https://img.b2bpic.net/free-photo/red-steel-tool-box-garage_613910-13498.jpg",
+              imageAlt: "Red steel tool box in a garage.",
+              beforeSrc: "https://img.b2bpic.net/free-photo/wood-shavings-machine_23-2147773752.jpg",
+              beforeAlt: "Wood shavings in machine",
               href: "#contact"
             },
             {
@@ -82,10 +82,10 @@ export default function HomePage() {
                 "Brake fluid flush service",
                 "Shock and strut inspection"
               ],
-              imageSrc: "https://images.pexels.com/photos/13961751/pexels-photo-13961751.jpeg?auto=compress&w=800",
-              imageAlt: "Fleet of trucks from above",
-              beforeSrc: "photo://warehouse logistics inventory control before organization",
-              beforeAlt: "Logistics fleet before maintenance",
+              imageSrc: "https://img.b2bpic.net/free-photo/white-semi-truck-driving-highway-sunset_23-2151998714.jpg",
+              imageAlt: "White semi-truck driving on a highway at sunset",
+              beforeSrc: "https://img.b2bpic.net/free-photo/engineer-woman-check-stock-details-tablet-checking-boxes-with-logistics-warehouse_181624-55541.jpg",
+              beforeAlt: "Engineer woman check stock details on tablet for checking boxes with logistics in warehouse",
               href: "#contact"
             },
             {
@@ -96,10 +96,10 @@ export default function HomePage() {
                 "Tire tread depth evaluation",
                 "Pressure sensor calibration"
               ],
-              imageSrc: "https://images.pexels.com/photos/1166209/pexels-photo-1166209.jpeg?auto=compress&w=800",
-              imageAlt: "Field at sunset",
-              beforeSrc: "photo://agricultural field irrigation system before upgrade",
-              beforeAlt: "Field machinery before service",
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-shot-sheep-grazing-green-fields-sunset_181624-11278.jpg",
+              imageAlt: "Beautiful shot of the sheep grazing in the green fields during sunset",
+              beforeSrc: "https://img.b2bpic.net/free-photo/mechanic-working-workshop_1170-2527.jpg",
+              beforeAlt: "agricultural field irrigation system before upgrade",
               href: "#contact"
             }
           ]}
