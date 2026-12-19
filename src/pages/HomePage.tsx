@@ -58,8 +58,8 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/hands-mechanic-using-diagnostic-tool_1170-1146.jpg",
               imageAlt: "Hands of mechanic using a diagnostic tool",
-              beforeSrc: "https://img.b2bpic.net/free-photo/close-up-man-holding-connector_23-2148254107.jpg",
-              beforeAlt: "Close-up of man holding connector",
+              beforeSrc: "photo://damaged car engine bay broken auto repair",
+              beforeAlt: "Damaged car engine bay before repair service",
               href: "#contact"
             },
             {
@@ -72,8 +72,8 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/male-mechanic-working-shop-car_23-2150170035.jpg",
               imageAlt: "Male mechanic working in the shop on a car",
-              beforeSrc: "https://img.b2bpic.net/free-photo/oil-truck-scrapyard-pile-waste_1172-359.jpg",
-              beforeAlt: "oil truck scrapyard pile waste",
+              beforeSrc: "photo://damaged car crashed front bumper auto body shop",
+              beforeAlt: "Damaged car front end before repair service",
               href: "#contact"
             },
             {
@@ -86,8 +86,8 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg?_wi=2",
               imageAlt: "Car wheel with new tires close up",
-              beforeSrc: "https://img.b2bpic.net/free-photo/mechanic-working-workshop_1170-2527.jpg",
-              beforeAlt: "old dark car engine oil filter",
+              beforeSrc: "photo://dirty broken car under hood before maintenance",
+              beforeAlt: "Damaged unmaintained car engine before oil service",
               href: "#contact"
             },
             {
@@ -100,8 +100,8 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/new-one-mechanic-holding-tire-repair-garage-replacement-winter-summer-tires_146671-16773.jpg",
               imageAlt: "New one. Mechanic holding a tire at the repair garage. Replacement of winter and summer tires",
-              beforeSrc: "https://img.b2bpic.net/free-photo/off-road-car-wilderness_23-2151482980.jpg",
-              beforeAlt: "Off-road car in the wilderness",
+              beforeSrc: "photo://damaged car flat tire smashed fender",
+              beforeAlt: "Damaged car wheel and suspension before repair",
               href: "#contact"
             }
           ]}
