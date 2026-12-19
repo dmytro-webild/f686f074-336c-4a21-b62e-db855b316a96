@@ -10,7 +10,7 @@ const EXAMPLE_JOBS = [
     id: "job-1",
     title: "Sedan Collision Damage & Body Panel Restoration",
     category: "Car Body Repair",
-    location: "Oxnard Main Repair Center",
+    location: "Los Angeles Main Repair Center",
     turnaround: "3 Days",
     vehicle: "Executive Sedan",
     beforeSrc: "https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg",
@@ -28,7 +28,7 @@ const EXAMPLE_JOBS = [
     id: "job-2",
     title: "Engine Diagnostics & Performance Overhaul",
     category: "Engine Diagnostics",
-    location: "Oxnard Main Repair Center",
+    location: "Los Angeles Main Repair Center",
     turnaround: "1 Day",
     vehicle: "Sports V6 Coupe",
     beforeSrc: "https://img.b2bpic.net/free-photo/brutal-tattooed-bearded-mechanic-specialist-repairs-car-engine-which-is-raised-hydraulic-lift-garage-service-station_613910-19599.jpg",
@@ -46,7 +46,7 @@ const EXAMPLE_JOBS = [
     id: "job-3",
     title: "Complete Ceramic Brake Overhaul & Rotor Resurfacing",
     category: "Brake Repair & Service",
-    location: "Los Angeles Repair Center",
+    location: "Oxnard Service Center",
     turnaround: "Same Day",
     vehicle: "Luxury SUV",
     beforeSrc: "https://img.b2bpic.net/free-photo/miserable-woman-crying-while-calling-help-mobile-phone-after-car-accident_637285-1089.jpg",
@@ -65,35 +65,35 @@ const EXAMPLE_JOBS = [
 const HOVER_PROJECT_ITEMS = [
   {
     title: "BMW M4 - Frame Alignment & Body Paint",
-    meta: ["Body Repair", "Oxnard Center", "3 Days"],
+    meta: ["Body Repair", "LA Main Center", "3 Days"],
     imageSrc: "https://img.b2bpic.net/free-photo/auto-service-salon-doign-car-wrapping_23-2149593873.jpg",
     imageAlt: "Auto service salon doign car wrapping",
     href: "/#contact"
   },
   {
     title: "Ford F-150 - Transmission & Drivetrain Flush",
-    meta: ["Maintenance", "Ventura & LA", "1 Day"],
+    meta: ["Maintenance", "Los Angeles", "1 Day"],
     imageSrc: "https://img.b2bpic.net/free-photo/mechanic-checking-car_329181-11879.jpg",
     imageAlt: "Mechanic checking a car",
     href: "/#contact"
   },
   {
     title: "Audi S5 - Ceramic Brake & Caliper Upgrade",
-    meta: ["Brake Service", "Oxnard Center", "Same Day"],
+    meta: ["Brake Service", "LA Main Center", "Same Day"],
     imageSrc: "https://img.b2bpic.net/free-photo/man-fixing-wheel-bolts_23-2148321924.jpg",
     imageAlt: "Man fixing the wheel bolts",
     href: "/#contact"
   },
   {
     title: "Mercedes C-Class - Computer Fault & Sensor Diagnostic",
-    meta: ["Diagnostics", "Oxnard Center", "1 Day"],
+    meta: ["Diagnostics", "LA Main Center", "1 Day"],
     imageSrc: "https://img.b2bpic.net/free-photo/top-view-woman-repairing-car_23-2150171260.jpg",
     imageAlt: "Top view woman repairing car",
     href: "/#contact"
   },
   {
     title: "Porsche - Laser Wheel Alignment & Suspension Tuning",
-    meta: ["Tire & Suspension", "Oxnard Center", "2 Hours"],
+    meta: ["Tire & Suspension", "LA Main Center", "2 Hours"],
     imageSrc: "https://img.b2bpic.net/free-photo/portrait-mechanic-carrying-tyre_1170-1157.jpg",
     imageAlt: "Portrait of mechanic carrying a tyre",
     href: "/#contact"
@@ -126,7 +126,7 @@ export default function OurJobsPage() {
 
             <Reveal variant="up" delay={0.3}>
               <p className="text-[length:var(--text-body-lg)] text-muted-foreground leading-relaxed mb-8 max-w-3xl font-[family-name:var(--font-body)]">
-                Explore real examples of automotive repair, body panel restoration, engine diagnostics, brake upgrades, and vehicle maintenance completed by our skilled mechanics at 640 Mountain View Ave, Oxnard, CA 93030 and across Ventura & Los Angeles.
+                Explore real examples of automotive repair, body panel restoration, engine diagnostics, brake upgrades, and vehicle maintenance completed by our skilled mechanics at our main repair centre in Los Angeles, CA.
               </p>
             </Reveal>
 
@@ -154,8 +154,8 @@ export default function OurJobsPage() {
                 <div className="text-[length:var(--text-small)] font-[family-name:var(--font-body)] text-muted-foreground mt-1">Master Mechanics</div>
               </div>
               <div className="p-5 rounded-[var(--radius-card)] bg-card border border-border">
-                <div className="font-[family-name:var(--font-label)] text-[length:var(--text-h3)] font-semibold text-accent">Oxnard & LA</div>
-                <div className="text-[length:var(--text-small)] font-[family-name:var(--font-body)] text-muted-foreground mt-1">Repair Facilities</div>
+                <div className="font-[family-name:var(--font-label)] text-[length:var(--text-h3)] font-semibold text-accent">LA Main Center</div>
+                <div className="text-[length:var(--text-small)] font-[family-name:var(--font-body)] text-muted-foreground mt-1">Los Angeles, CA</div>
               </div>
             </div>
           </Reveal>
@@ -357,7 +357,7 @@ export default function OurJobsPage() {
           </Reveal>
           <Reveal variant="up" delay={0.3}>
             <p className="text-[length:var(--text-body-lg)] font-[family-name:var(--font-body)] text-muted-foreground leading-relaxed mb-8">
-              Whether you need collision body repair, engine diagnostics, brake maintenance, or routine servicing, our certified mechanics are here to help at 640 Mountain View Ave, Oxnard, CA 93030.
+              Whether you need collision body repair, engine diagnostics, brake maintenance, or routine servicing, our certified mechanics are here to help at our main repair centre in Los Angeles, CA.
             </p>
           </Reveal>
           <Reveal variant="up" delay={0.4}>
