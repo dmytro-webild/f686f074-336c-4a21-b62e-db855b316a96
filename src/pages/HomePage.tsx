@@ -43,63 +43,65 @@ export default function HomePage() {
 
       <div id="services" data-webild-section="ServicesIndustryTiles" data-webild-section-id="ServicesIndustryTiles-1" data-section="services">
         <ServicesIndustryTiles
-          title="Comprehensive Industry & Service Solutions"
+          title="Comprehensive Auto Repair Services"
+          label="OUR REPAIR SERVICES"
+          description="From computer diagnostics to complete brake and engine maintenance, our skilled mechanics ensure your vehicle stays safe and reliable."
           linkText="Visit Our Shop"
           items={[
             {
-              title: "Data centres",
-              description: "State-of-the-art diagnostic testing and server infrastructure maintenance.",
+              title: "Engine Diagnostics",
+              description: "Full computer scan, error code diagnostics, sensor testing, and engine performance tuning.",
               facts: [
-                "Computer scanner codes read",
-                "Environmental control analysis",
-                "Full system health reports"
+                "OBD-II scanner diagnosis",
+                "Check engine light trouble codes",
+                "Spark plug & ignition system test"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/mainframe-devices-racks-room-with-big-data-cyber-internet-content-neon-light-cloud-computing-server-cabinet-modern-communication-storage-hardware-system_90220-1386.jpg",
-              imageAlt: "Mainframe devices on racks in room with big data cyber internet content Neon light cloud computing server cabinet modern",
-              beforeSrc: "https://img.b2bpic.net/free-photo/lights-lifestyle-lifestyle-lights-pole-street_53876-42266.jpg",
-              beforeAlt: "lights lifestyle lifestyle lights pole street",
+              imageSrc: "photo://car engine diagnostic scan in workshop",
+              imageAlt: "Mechanic running diagnostic scan on car engine",
+              beforeSrc: "photo://dirty engine bay needing repair",
+              beforeAlt: "Dirty car engine bay before repair",
               href: "#contact"
             },
             {
-              title: "Manufacturing",
-              description: "Routine machinery maintenance, filter replacements, and regular tune-ups.",
+              title: "Brake Repair & Service",
+              description: "Comprehensive brake pad replacement, rotor resurfacing, line bleeding, and ABS system repair.",
               facts: [
-                "Synthetic oil and filter change",
-                "Fluid top-offs and belt checks",
-                "Comprehensive facility checkup"
+                "Brake pad & rotor replacement",
+                "Brake fluid flush & bleed",
+                "ABS brake safety inspection"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/red-steel-tool-box-garage_613910-13498.jpg",
-              imageAlt: "Red steel tool box in a garage.",
-              beforeSrc: "https://img.b2bpic.net/free-photo/wood-shavings-machine_23-2147773752.jpg",
-              beforeAlt: "Wood shavings in machine",
+              imageSrc: "photo://mechanic replacing car brake disc and pads",
+              imageAlt: "Mechanic servicing car brake pads and rotors",
+              beforeSrc: "photo://worn rusty car brake rotor disc",
+              beforeAlt: "Worn out brake rotor disc before service",
               href: "#contact"
             },
             {
-              title: "Logistics",
-              description: "Fleet safety, suspension checks, and heavy vehicle braking systems.",
+              title: "Oil & Maintenance",
+              description: "Synthetic oil changes, oil filter replacement, fluid top-offs, and 30-point safety checkups.",
               facts: [
-                "Pad and rotor replacement",
-                "Brake fluid flush service",
-                "Shock and strut inspection"
+                "Full synthetic oil & filter change",
+                "Fluid levels check & top-off",
+                "Multi-point vehicle inspection"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/white-semi-truck-driving-highway-sunset_23-2151998714.jpg",
-              imageAlt: "White semi-truck driving on a highway at sunset",
-              beforeSrc: "https://img.b2bpic.net/free-photo/engineer-woman-check-stock-details-tablet-checking-boxes-with-logistics-warehouse_181624-55541.jpg",
-              beforeAlt: "Engineer woman check stock details on tablet for checking boxes with logistics in warehouse",
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-servicing-car-engine_1170-1359.jpg",
+              imageAlt: "Mechanic servicing car engine oil",
+              beforeSrc: "photo://old dark car engine oil filter",
+              beforeAlt: "Used dirty engine oil filter before replacement",
               href: "#contact"
             },
             {
-              title: "Agriculture",
-              description: "Precision wheel balancing, tire rotation, and field equipment alignment.",
+              title: "Tire & Suspension",
+              description: "Precision laser wheel alignment, tire rotation, wheel balancing, and strut/shock absorber replacement.",
               facts: [
-                "Laser wheel alignment service",
-                "Tire tread depth evaluation",
-                "Pressure sensor calibration"
+                "Laser 4-wheel alignment",
+                "Tire rotation & high-speed balancing",
+                "Shocks & struts safety check"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-shot-sheep-grazing-green-fields-sunset_181624-11278.jpg",
-              imageAlt: "Beautiful shot of the sheep grazing in the green fields during sunset",
-              beforeSrc: "https://img.b2bpic.net/free-photo/mechanic-working-workshop_1170-2527.jpg",
-              beforeAlt: "agricultural field irrigation system before upgrade",
+              imageSrc: "photo://mechanic working on car wheel alignment",
+              imageAlt: "Auto technician setting up wheel alignment",
+              beforeSrc: "photo://uneven worn out car tire tread",
+              beforeAlt: "Unevenly worn tire tread before alignment",
               href: "#contact"
             }
           ]}
