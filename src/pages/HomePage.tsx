@@ -45,9 +45,23 @@ export default function HomePage() {
         <ServicesIndustryTiles
           title="Comprehensive Auto Repair Services"
           label="OUR REPAIR SERVICES"
-          description="From computer diagnostics to complete brake and engine maintenance, our skilled mechanics ensure your vehicle stays safe and reliable."
+          description="From complete car body repair and collision damage restoration to engine diagnostics and brake maintenance, our skilled mechanics ensure your vehicle looks and performs like new."
           linkText="Visit Our Shop"
           items={[
+            {
+              title: "Car Body Repair",
+              description: "Expert auto body repair, collision restoration, dent & scratch removal, panel beating, and precision paint refinishing.",
+              facts: [
+                "Collision damage & dent repair",
+                "Body panel restoration & alignment",
+                "Precision color match paint refinishing"
+              ],
+              imageSrc: "https://img.b2bpic.net/free-photo/employees-working-together-fix-car_482257-76242.jpg",
+              imageAlt: "Employees working together to fix car",
+              beforeSrc: "https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14041.jpg",
+              beforeAlt: "dented damaged car body collision repair before restoration",
+              href: "#contact"
+            },
             {
               title: "Engine Diagnostics",
               description: "Full computer scan, error code diagnostics, sensor testing, and engine performance tuning.",
@@ -200,7 +214,7 @@ export default function HomePage() {
             },
             {
               title: "What auto repair services do you handle?",
-              description: "We provide comprehensive service including brake repairs, engine diagnostics, oil changes, tire rotations, and general maintenance."
+              description: "We provide comprehensive service including car body repair, collision restoration, brake repairs, engine diagnostics, oil changes, tire rotations, and general maintenance."
             },
             {
               title: "How long does a standard oil change take?",
