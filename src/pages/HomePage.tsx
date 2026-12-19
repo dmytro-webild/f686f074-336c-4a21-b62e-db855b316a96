@@ -58,8 +58,8 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/hands-mechanic-using-diagnostic-tool_1170-1146.jpg",
               imageAlt: "Hands of mechanic using a diagnostic tool",
-              beforeSrc: "photo://damaged car engine bay broken auto repair",
-              beforeAlt: "Damaged car engine bay before repair service",
+              beforeSrc: "https://img.b2bpic.net/free-photo/brutal-tattooed-bearded-mechanic-specialist-repairs-car-engine-which-is-raised-hydraulic-lift-garage-service-station_613910-19599.jpg",
+              beforeAlt: "Brutal tattooed bearded mechanic specialist repairs the car engine which is raised on the hydraulic lift in the garage. ",
               href: "#contact"
             },
             {
@@ -72,8 +72,8 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/male-mechanic-working-shop-car_23-2150170035.jpg",
               imageAlt: "Male mechanic working in the shop on a car",
-              beforeSrc: "photo://damaged car crashed front bumper auto body shop",
-              beforeAlt: "Damaged car front end before repair service",
+              beforeSrc: "https://img.b2bpic.net/free-photo/miserable-woman-crying-while-calling-help-mobile-phone-after-car-accident_637285-1089.jpg",
+              beforeAlt: "Miserable woman crying while calling for help over mobile phone after a car accident",
               href: "#contact"
             },
             {
@@ -86,8 +86,8 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/car-wheel-with-new-tires-close-up_1303-31692.jpg?_wi=2",
               imageAlt: "Car wheel with new tires close up",
-              beforeSrc: "photo://dirty broken car under hood before maintenance",
-              beforeAlt: "Damaged unmaintained car engine before oil service",
+              beforeSrc: "https://img.b2bpic.net/free-photo/top-view-man-repairing-car_23-2150171251.jpg",
+              beforeAlt: "Top view man repairing car",
               href: "#contact"
             },
             {
@@ -100,8 +100,8 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/new-one-mechanic-holding-tire-repair-garage-replacement-winter-summer-tires_146671-16773.jpg",
               imageAlt: "New one. Mechanic holding a tire at the repair garage. Replacement of winter and summer tires",
-              beforeSrc: "photo://damaged car flat tire smashed fender",
-              beforeAlt: "Damaged car wheel and suspension before repair",
+              beforeSrc: "https://img.b2bpic.net/free-photo/stopped-white-car-with-punctured-car-tire-roadside_651396-2398.jpg",
+              beforeAlt: "Stopped white car with punctured car tire on a roadside",
               href: "#contact"
             }
           ]}
