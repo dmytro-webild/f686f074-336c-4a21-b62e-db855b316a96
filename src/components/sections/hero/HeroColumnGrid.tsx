@@ -93,6 +93,7 @@ const HeroColumnGrid = ({
           modelSrc={VEHICLE_MODEL_URL}
           title="5XLINE"
           glow="#e1fcad"
+          scale={0.65}
           ariaLabel="3D vehicle product with reflection"
           className="size-full"
         />

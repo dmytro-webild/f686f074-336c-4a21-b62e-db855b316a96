@@ -17,6 +17,7 @@ export type MirrorStageProps = {
   tilt?: number;
   swing?: number;
   light?: number;
+  scale?: number;
   prepare?: (model: THREE.Object3D) => THREE.Object3D;
   ariaLabel?: string;
   className?: string;
@@ -95,6 +96,7 @@ const MirrorStage = ({
   tilt = 3,
   swing = 38,
   light = 0.85,
+  scale = 1,
   prepare,
   ariaLabel = "3D product showcase with reflection",
   className,
@@ -173,7 +175,7 @@ const MirrorStage = ({
 
     const render = () => {
       const unit = (2 * DISTANCE * Math.tan((FOV * DEG) / 2)) / h;
-      const size = Math.min(h * 0.6, (w * 0.75 * tall) / wide);
+      const size = Math.min(h * 0.6, (w * 0.75 * tall) / wide) * scale;
       const air = size * 0.025;
       const floor = h / 2 + size * 0.38;
       const arrive = calm ? 1 : 1 - Math.pow(1 - Math.min(1, time / 1.6), 4);
@@ -312,7 +314,7 @@ const MirrorStage = ({
       [shade, mirror, flat, plane, shadow.material, reflection.material, renderer].forEach((item) => item.dispose());
       canvas.remove();
     };
-  }, [modelSrc, prepare, glow, angle, tilt, swing, light, cast]);
+  }, [modelSrc, prepare, glow, angle, tilt, swing, light, cast, scale]);
 
   return (
     <section aria-label={ariaLabel} className={cn("relative h-svh w-full overflow-hidden bg-deep text-white", className)}>
