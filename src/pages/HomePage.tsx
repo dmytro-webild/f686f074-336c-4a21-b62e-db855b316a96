@@ -43,55 +43,63 @@ export default function HomePage() {
 
       <div id="services" data-webild-section="ServicesIndustryTiles" data-webild-section-id="ServicesIndustryTiles-1" data-section="services">
         <ServicesIndustryTiles
-          title="Comprehensive Automotive Care"
+          title="Comprehensive Industry & Service Solutions"
           linkText="Visit Our Shop"
           items={[
             {
-              title: "Engine Diagnostics",
-              description: "State-of-the-art diagnostic testing to identify issues fast.",
+              title: "Data centres",
+              description: "State-of-the-art diagnostic testing and server infrastructure maintenance.",
               facts: [
                 "Computer scanner codes read",
-                "Check engine light analysis",
-                "Full engine health reports"
+                "Environmental control analysis",
+                "Full system health reports"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/attentive-mechanic-working-laptop_1170-1546.jpg",
-              imageAlt: "Attentive mechanic working on laptop",
+              imageSrc: "https://img.b2bpic.net/free-photo/mainframe-devices-racks-room-with-big-data-cyber-internet-content-neon-light-cloud-computing-server-cabinet-modern-communication-storage-hardware-system_90220-1386.jpg",
+              imageAlt: "Mainframe devices on racks in room with big data cyber internet content Neon light cloud computing server cabinet modern",
+              beforeSrc: "https://img.b2bpic.net/free-photo/lights-lifestyle-lifestyle-lights-pole-street_53876-42266.jpg",
+              beforeAlt: "lights lifestyle lifestyle lights pole street",
               href: "#contact"
             },
             {
-              title: "Routine Maintenance",
-              description: "Oil changes, filter replacements, and regular tune-ups.",
+              title: "Manufacturing",
+              description: "Routine machinery maintenance, filter replacements, and regular tune-ups.",
               facts: [
                 "Synthetic oil and filter change",
                 "Fluid top-offs and belt checks",
-                "Comprehensive vehicle checkup"
+                "Comprehensive facility checkup"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/technician-checking-vehicle-bottom_23-2147897952.jpg",
-              imageAlt: "Technician checking vehicle bottom",
+              imageSrc: "https://img.b2bpic.net/free-photo/red-steel-tool-box-garage_613910-13498.jpg",
+              imageAlt: "Red steel tool box in a garage.",
+              beforeSrc: "https://img.b2bpic.net/free-photo/wood-shavings-machine_23-2147773752.jpg",
+              beforeAlt: "Wood shavings in machine",
               href: "#contact"
             },
             {
-              title: "Brake & Suspension",
-              description: "Ensure your safety with complete brake system checks.",
+              title: "Logistics",
+              description: "Fleet safety, suspension checks, and heavy vehicle braking systems.",
               facts: [
                 "Pad and rotor replacement",
                 "Brake fluid flush service",
                 "Shock and strut inspection"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-changing-brake-discs-car-service_1303-26909.jpg",
-              imageAlt: "Mechanic changing brake discs in car service",
+              imageSrc: "https://img.b2bpic.net/free-photo/white-semi-truck-driving-highway-sunset_23-2151998714.jpg",
+              imageAlt: "White semi-truck driving on a highway at sunset",
+              beforeSrc: "https://img.b2bpic.net/free-photo/engineer-woman-check-stock-details-tablet-checking-boxes-with-logistics-warehouse_181624-55541.jpg",
+              beforeAlt: "Engineer woman check stock details on tablet for checking boxes with logistics in warehouse",
               href: "#contact"
             },
             {
-              title: "Tire & Alignment",
-              description: "Precision wheel balancing and tire rotation services.",
+              title: "Agriculture",
+              description: "Precision wheel balancing, tire rotation, and field equipment alignment.",
               facts: [
                 "Laser wheel alignment service",
                 "Tire tread depth evaluation",
                 "Pressure sensor calibration"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-mechanic-working_23-2148327597.jpg",
-              imageAlt: "Front view male mechanic working",
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-shot-sheep-grazing-green-fields-sunset_181624-11278.jpg",
+              imageAlt: "Beautiful shot of the sheep grazing in the green fields during sunset",
+              beforeSrc: "https://img.b2bpic.net/free-photo/mechanic-working-workshop_1170-2527.jpg",
+              beforeAlt: "agricultural field irrigation system before upgrade",
               href: "#contact"
             }
           ]}
